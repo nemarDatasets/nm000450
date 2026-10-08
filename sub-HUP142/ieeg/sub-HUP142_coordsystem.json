@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "The release contains no electrode coordinates; electrodes.tsv lists contact names only (from the channel names), coordinates n/a."
+}

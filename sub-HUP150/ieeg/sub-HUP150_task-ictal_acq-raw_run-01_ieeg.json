@@ -1,0 +1,16 @@
+{
+  "TaskName": "ictal",
+  "SamplingFrequency": 511.984,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 34.001063,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 75,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "iEEGPlacementScheme": "clinically determined (ECoG grids/strips and/or SEEG depth electrodes; paper)",
+  "iEEGGround": "n/a",
+  "Manufacturer": "n/a",
+  "TaskDescription": "Ictal clip as exported by the authors from IEEG.org ('raw_signal' in the release file name): referential channels at the recording sampling rate; the release and paper describe no processing of these clips. Markers seizure_EEC/UEO/end from the release seizure table.",
+  "iEEGReference": "referential (channel names end in '-Ref'); reference electrode not stated",
+  "SoftwareFilters": "n/a"
+}

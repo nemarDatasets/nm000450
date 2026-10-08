@@ -1,0 +1,71 @@
+{
+  "clip_type": {
+    "Description": "interictal / preictal / ictal (release file type)"
+  },
+  "data_state": {
+    "Description": "processed = authors' processed 200 Hz clip (acq-proc); as exported (raw) = authors' IEEG.org export at the recording rate (acq-raw)"
+  },
+  "seizure_number": {
+    "Description": "seizure index of the release (sz-<n>); run = n + 1"
+  },
+  "seizure_type": {
+    "Description": "ILAE seizure type from the release table (FAS, FIAS, FBTCS, subclinical, unknown)"
+  },
+  "seizure_category": {
+    "Description": "release table 'Seizure category'"
+  },
+  "eec_s": {
+    "Description": "earliest electrographic change, seconds from the start of the IEEG.org recording (release table)",
+    "Units": "s"
+  },
+  "ueo_s": {
+    "Description": "unequivocal electrographic onset, seconds from the start of the IEEG.org recording",
+    "Units": "s"
+  },
+  "end_s": {
+    "Description": "seizure end, seconds from the start of the IEEG.org recording",
+    "Units": "s"
+  },
+  "seizure_duration_s": {
+    "Description": "release table 'Seizure duration'",
+    "Units": "s"
+  },
+  "n_regions": {
+    "Description": "number of brain regions recruited (release table)"
+  },
+  "total_volume_cm3": {
+    "Description": "release table 'Total Volume (cm^3)'",
+    "Units": "cm^3"
+  },
+  "nhs3": {
+    "Description": "National Hospital Seizure Severity Scale score (release table)"
+  },
+  "log_duration": {
+    "Description": "release table 'Log duration'"
+  },
+  "seizure_severity": {
+    "Description": "release table 'Seizure severity'"
+  },
+  "seizure_severity_nmf": {
+    "Description": "release table 'Seizure severity (NMF)'"
+  },
+  "ieeg_org_file": {
+    "Description": "IEEG.org recording name of the release table (e.g. HUP64_phaseII)"
+  },
+  "clip_start_ieeg_org_s": {
+    "Description": "ictal clips: time of the first sample, seconds from the start of the IEEG.org recording (release CSV index)",
+    "Units": "s"
+  },
+  "clip_time_axis_s": {
+    "Description": "processed clips: first..last value of the release CSV time column (seconds; preictal clips end at 0 = seizure onset)"
+  },
+  "n_samples": {
+    "Description": "samples per channel"
+  },
+  "source_file": {
+    "Description": "release file in sourcedata/pennsieve-326-v1"
+  },
+  "source_sha256": {
+    "Description": "SHA-256 of the release file"
+  }
+}

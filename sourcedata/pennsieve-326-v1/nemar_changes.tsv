@@ -1,0 +1,5 @@
+file	change	original_sha256	new_sha256
+files/data/seizure_metadata_with_severity.xlsx	docProps created/modified dates: day set to 01, time 00:00:00; cell contents unchanged	2b26718833163b2f114ba88d188599e24f4980087005df2fdde43a757c264096	218ed2f44f35096567b43708570b92ca3eb16610565b65411365e167a6b014fb
+files/.DS_Store	not copied (macOS .DS_Store)	n/a	n/a
+files/data/metadata.	not copied (byte-identical duplicate of seizure_metadata_with_severity.xlsx (sha256 2b267188...))	n/a	n/a
+files/data/.DS_Store	not copied (macOS .DS_Store)	n/a	n/a

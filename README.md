@@ -1,0 +1,79 @@
+# Seizure severity score dataset (Pattnaik et al. 2023): HUP iEEG clips (derivative dataset, mixed processing)
+
+## Overview
+NEMAR redistribution of Pennsieve Discover dataset 326, version 1 ("Seizure severity score", doi:10.26275/gc2e-qd0w;
+Akash Pattnaik and Brian Litt, Penn CNT, The University of Pennsylvania; published 2023-07). Data for Pattnaik AR et al.,
+"The seizure severity score: a quantitative tool for comparing seizures and their response to therapy", J Neural Eng
+2023;20(4):046026 (doi:10.1088/1741-2552/aceca1). Code: https://github.com/penn-cnt/Pattnaik-seizure-severity.
+
+**This dataset mixes PROCESSED and as-exported data; it is labelled as a derivative dataset as a whole.**
+- `acq-proc` (task-interictal, task-preictal): the authors' **processed** clips, 60 s at 200 Hz: 60 Hz notch,
+  1-120 Hz Butterworth, common average reference, polyphase resampling to 200 Hz, 0.5-80 Hz Butterworth (paper 2.2).
+  These are NOT raw data.
+- `acq-raw` (task-ictal): the authors' ictal clips exported from IEEG.org at the recording sampling rate
+  (release file name `raw_signal_elec-all_period-ictal_sz-<n>.csv`), referential channels (`EEG <contact>-Ref`).
+  Neither the release nor the paper describes processing of these clips; they are as exported by the authors.
+
+## Contents
+- 53 patients (sub-HUP###, the HUP research numbers used by the authors and by IEEG.org), 1566 clips,
+  27.68 h in total: interictal 1060 (17.67 h), preictal
+  253 (4.22 h), ictal 253 (5.80 h).
+  Ictal sampling rates (from the CSV time index): {'511.993': 6, '511.991': 22, '511.992': 17, '511.977': 4, '511.975': 3, '511.976': 3, '511.986': 5, '511.974': 2, '511.973': 1, '511.989': 17, '511.988': 4, '511.999': 2, '511.985': 7, '511.987': 8, '511.99': 16, '511.983': 8, '511.984': 5, '511.995': 6, '511.996': 2, '511.997': 4, '499.99': 6, '499.989': 6, '499.993': 2, '499.988': 5, '499.992': 2, '499.991': 5, '499.996': 1, '499.995': 3, '499.982': 1, '499.974': 2, '499.975': 1, '499.976': 1, '499.973': 1, '499.978': 1, '499.977': 1, '499.979': 1, '499.986': 1, '499.985': 1, '499.981': 1, '499.998': 1, '499.994': 2, '1023.98': 11, '1023.99': 33, '511.994': 5, '1024': 4, '511.979': 3, '511.981': 1, '511.98': 4, '511.971': 1, '511.982': 3, '511.978': 1}.
+- Run numbers = release index + 1 (interictal_eeg_<k> -> run k+1; sz-<n> -> run n+1, the same run number for the preictal and
+  ictal clip of a seizure).
+- `sub-*/sub-*_scans.tsv`: per clip the release seizure table (type, category, EEC/UEO/end in seconds from the start of the
+  IEEG.org recording, duration, number of regions, volume, NHS3, severity scores, IEEG.org recording name), the first
+  sample time of each ictal clip in the IEEG.org recording, the source file and its SHA-256.
+- Ictal `_events.tsv` and BrainVision markers: seizure_EEC, seizure_UEO, seizure_end (from the release table).
+- Interictal clips: 20 per patient; the paper describes 30-s interictal epochs, the released files are 60 s.
+- The release seizure table lists 54 patients and 256 seizures; 1 patient(s) without data folder
+  (HUP125) and 3 seizure(s) without an ictal clip (HUP125/sz-0, HUP125/sz-1, HUP125/sz-2).
+- electrodes.tsv lists contact names only (no coordinates in the release); channel types are MISC because the release does
+  not state ECoG vs SEEG per channel (participants.tsv gives the implant type from ds004100 where available).
+- `sourcedata/pennsieve-326-v1/`: all release CSVs (unchanged), the seizure table (xlsx), Pennsieve readme, manifest,
+  changelog, banner, metadata records and file listing. Not copied: two .DS_Store files and `files/data/metadata.`
+  (byte-identical copy of the xlsx).
+
+## Units
+The release does not state the signal units (channels.tsv: n/a). Values are written exactly as released (float32 of the CSV
+values; every value checked); the amplitude range is consistent with microvolts (BrainVision default).
+
+## Patient overlap with other public datasets
+- OpenNeuro ds004100 / NEMAR on004100 (HUP iEEG epilepsy dataset, raw interictal and ictal EDF from IEEG.org, CC0):
+  48 of the 53 patients here have the same HUP id there (HUP064, HUP065, HUP070, HUP074, HUP075, HUP080, HUP086, HUP087, HUP088, HUP089, HUP094, HUP105, HUP106, HUP107, HUP111, HUP112, HUP114, HUP116, HUP123, HUP126, HUP130, HUP132, HUP133, HUP134, HUP135, HUP138, HUP139, HUP140, HUP142, HUP144, HUP146, HUP148, HUP150, HUP151, HUP157, HUP158, HUP162, HUP163, HUP164, HUP166, HUP171, HUP172, HUP177, HUP181, HUP185, HUP187, HUP188, HUP190). The ictal clips of both
+  datasets come from the same IEEG.org recordings, so some seizures are likely present in both (not compared sample by
+  sample). What this dataset adds: the authors' processed interictal/preictal clips, the per-seizure severity table and
+  patients not in ds004100. participants.tsv flags `in_ds004100` and copies age/sex/implant/therapy/Engel from ds004100.
+- NEMAR nm000438 (PennEPI): its releases do not state their HUP/IEEG.org id except PennEPI00049 = HUP173, which is not in
+  this dataset; overlap otherwise undetermined (same centre).
+- NEMAR nm000407 (normative sleep/wake atlas) uses Penn RID codes without a HUP mapping; overlap undetermined.
+- Pennsieve 179 (HUP Interictal iEEG Atlas, separate NEMAR dataset) numbers its patients 1-60 without HUP ids; overlap
+  undetermined.
+
+## Privacy
+Subjects are identified by HUP research numbers (public IEEG.org/ds004100 identifiers). No names, record numbers or recording
+dates are present: CSV time stamps are seconds from the start of each IEEG.org recording. The only dates (xlsx document
+properties) keep year and month with day 01. The hospital can link HUP numbers to patients (key-status retained).
+
+## Ethics
+"Data collection for research received prior approval by the HUP institutional review board and informed consent was obtained
+from each subject." (Pattnaik et al. 2023, section 2.1)
+
+## Licence
+ODC-By-1.0 (Pennsieve licence field: "Open Data Commons Attribution"). Attribution: cite the dataset DOI and the paper.
+
+## Release readme (verbatim)
+### Objective
+Epilepsy is a neurological disorder characterized by recurrent seizures which vary widely in severity, from clinically silent to prolonged convulsions. Measuring severity is crucial for guiding therapy, particularly when complete control is not possible. Seizure diaries, the current standard for guiding therapy, are insensitive to the duration of events or the propagation of seizure activity across the brain. We present a quantitative seizure severity score that incorporates EEG and clinical data and demonstrate how it can guide epilepsy therapies.
+
+### Approach
+We collected intracranial EEG and clinical semiology data from 54 epilepsy patients who had 256 seizures during invasive, in-hospital presurgical evaluation. We applied an absolute slope algorithm to EEG recordings to identify seizing channels. From this data, we developed a seizure severity score that combines seizure duration, spread, and semiology using non-negative matrix factorization. For validation, we assessed its correlation with independent measures of epilepsy burden: seizure types, epilepsy duration, a pharmacokinetic model of medication load, and response to epilepsy surgery. We investigated the association between the seizure severity score and pre-ictal network features.
+
+### Main results
+The seizure severity score augmented clinical classification by objectively delineating seizure duration and spread from recordings in available electrodes. Lower preictal medication loads were associated with higher seizure severity scores (p = 0.018, 97.5% CI = [-1.242, -0.116]) and lower pre-surgical severity was associated with better surgical outcome (p = 0.042). In 85% of patients with multiple seizure types, greater preictal change from baseline was associated with higher severity.
+
+### Significance
+We present a quantitative measure of seizure severity that includes EEG and clinical features, validated on gold standard in-patient recordings. We provide a framework for extending our tool’s utility to ambulatory EEG devices, for linking it to seizure semiology measured by wearable sensors, and as a tool to advance data-driven epilepsy care.
+
+### Keywords
+epilepsy; seizure spread; intracranial EEG

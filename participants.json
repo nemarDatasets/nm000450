@@ -1,0 +1,29 @@
+{
+  "n_interictal": {
+    "Description": "interictal clips in this dataset"
+  },
+  "n_preictal": {
+    "Description": "preictal clips"
+  },
+  "n_ictal": {
+    "Description": "ictal clips"
+  },
+  "in_ds004100": {
+    "Description": "same HUP id is a participant of OpenNeuro ds004100 (NEMAR on004100)"
+  },
+  "ds004100_age": {
+    "Description": "age from ds004100 participants.tsv (not part of the Pennsieve 326 release)"
+  },
+  "ds004100_sex": {
+    "Description": "sex from ds004100 participants.tsv"
+  },
+  "ds004100_implant": {
+    "Description": "implant type (ECOG/SEEG) from ds004100 participants.tsv"
+  },
+  "ds004100_therapy": {
+    "Description": "therapy from ds004100 participants.tsv"
+  },
+  "ds004100_engel": {
+    "Description": "Engel class from ds004100 participants.tsv"
+  }
+}

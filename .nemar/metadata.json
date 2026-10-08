@@ -1,0 +1,130 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Akash Pattnaik": {},
+    "Brian Litt": {
+      "orcid": "0000-0003-2732-6927"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.26275/gc2e-qd0w",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1088/1741-2552/aceca1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000450",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000450",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "N G: NSF graduate research fellowship."
+    },
+    {
+      "funder_name": "NSF",
+      "award_title": "Graduate research fellowship"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "T32NS09100607"
+    },
+    {
+      "funder_name": "NINDS",
+      "award_number": "R25NS065745"
+    },
+    {
+      "funder_name": "NINDS",
+      "award_number": "K23NS12140101A1"
+    },
+    {
+      "funder_name": "NINDS",
+      "award_number": "R01NS116504"
+    },
+    {
+      "funder_name": "NINDS",
+      "award_number": "R01NS125137"
+    },
+    {
+      "funder_name": "NINDS",
+      "award_number": "DP1NS122038"
+    },
+    {
+      "funder_name": "American Epilepsy Society",
+      "award_number": "953257"
+    },
+    {
+      "funder_name": "Burroughs Wellcome Fund"
+    },
+    {
+      "funder_name": "Pennsylvania Tobacco Fund"
+    },
+    {
+      "funder_name": "Thornton Foundation"
+    },
+    {
+      "funder_name": "Mirowski Family Foundation"
+    }
+  ],
+  "title": "Seizure severity score dataset (Pattnaik et al. 2023): processed interictal/preictal and exported ictal iEEG clips, 53 HUP patients",
+  "license": "ODC-By-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "59.96 GB (4593 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".jpg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".xlsx"
+  ],
+  "description": "This derivative dataset redistributes intracranial EEG (SEEG/ECoG) clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, supporting the seizure severity score. It includes processed interictal and preictal clips (60 s, 200 Hz) and ictal clips exported at the native recording rate, with a per-seizure table of severity scores and clinical features. The data support quantitative comparison of seizures and their response to therapy.",
+  "methods_description": "Intracranial EEG was recorded during invasive presurgical evaluation. Interictal and preictal clips were processed with a 60 Hz notch filter, 1-120 Hz Butterworth filtering, common average reference, resampling to 200 Hz, and 0.5-80 Hz Butterworth filtering. White-matter, outside-brain and noisy SEEG contacts were excluded. Ictal clips were exported from IEEG.org at the recording sampling rate with seizure onset and end markers.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+    },
+    {
+      "term": "seizure severity"
+    },
+    {
+      "term": "SEEG"
+    },
+    {
+      "term": "ECoG"
+    }
+  ],
+  "source_hash": "227a5670a187f6f7f3be2fdef44eebf2a4709c600e85062887ab529d53072652"
+}

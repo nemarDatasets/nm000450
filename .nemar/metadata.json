@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Pattnaik-2023-seizure-10.1088/1741-2552/aceca1",
-  "description": "This derivative dataset redistributes intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, supporting a quantitative seizure severity score. It includes processed interictal and preictal clips, as-exported ictal clips, and a per-seizure table of clinical and EEG-derived severity measures. The score combines seizure duration, spread, and semiology, and was validated against medication load and surgical outcome.",
-  "methods_description": "Intracranial EEG (ECoG and SEEG) was recorded during invasive presurgical evaluation. Interictal and preictal 60-s clips were notch filtered at 60 Hz, band-pass filtered at 1-120 Hz, common-average referenced, resampled to 200 Hz, and filtered at 0.5-80 Hz, with noisy and white-matter contacts excluded. Ictal clips were exported from IEEG.org at the native sampling rate. Seizing channels were identified with an absolute slope algorithm, and severity was computed using non-negative matrix factorization.",
+  "title": "Seizure severity score dataset: HUP iEEG clips (Pattnaik-2023-seizure-10.1088/1741-2552/aceca1)",
+  "description": "This derivative dataset redistributes intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania (HUP), supporting a quantitative seizure severity score. It includes 1566 clips: processed interictal and preictal clips (60 s, 200 Hz) and ictal clips exported at the recording sampling rate. A per-seizure table of severity scores and clinical and EEG annotations accompanies the clips. The data support comparing seizures and their response to therapy.",
+  "methods_description": "Intracranial EEG (ECoG and SEEG) was recorded during invasive presurgical evaluation. Interictal and preictal clips were processed with a 60 Hz notch, 1-120 Hz Butterworth filtering, common average referencing, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering. White-matter, outside-brain and noisy contacts were excluded. Ictal clips were exported from IEEG.org at the native sampling rate. Seizing channels were identified with an absolute slope algorithm, and the severity score was derived with non-negative matrix factorization.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,18 +90,18 @@
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "NINDS",
-      "award_number": "DP1NS122038"
+      "funder_name": "Pennsylvania Tobacco Fund"
+    },
+    {
+      "funder_name": "Thornton Foundation"
     },
     {
       "funder_name": "American Epilepsy Society",
       "award_number": "953257"
     },
     {
-      "funder_name": "Pennsylvania Tobacco Fund"
-    },
-    {
-      "funder_name": "Thornton Foundation"
+      "funder_name": "NINDS",
+      "award_number": "DP1NS122038"
     },
     {
       "funder_name": "Mirowski Family Foundation"
@@ -127,5 +127,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "70e80f8529eb670dd8cf0d5ea1e1b505eb404a0b48dea625fb4f08dead971649"
+  "source_hash": "d554a299172c47a249bf4701f47a7286b6a78d3c7befad86fc311b0402a81e2a"
 }

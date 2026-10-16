@@ -1,5 +1,5 @@
 {
-  "Name": "Seizure severity score dataset (Pattnaik et al. 2023): processed interictal/preictal and exported ictal iEEG clips, 53 HUP patients",
+  "Name": "Pattnaik-2023-seizure-10.1088/1741-2552/aceca1",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "ODC-By-1.0",

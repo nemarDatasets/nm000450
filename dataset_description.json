@@ -1,5 +1,5 @@
 {
-  "Name": "Pattnaik-2023-seizure-10.1088/1741-2552/aceca1",
+  "Name": "Seizure severity score dataset: HUP iEEG clips (Pattnaik-2023-seizure-10.1088/1741-2552/aceca1)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "ODC-By-1.0",

@@ -1,12 +1,41 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Pattnaik-2023-seizure-10.1088/1741-2552/aceca1",
+  "description": "This derivative dataset redistributes intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, supporting a quantitative seizure severity score. It includes processed interictal and preictal clips, as-exported ictal clips, and a per-seizure table of clinical and EEG-derived severity measures. The score combines seizure duration, spread, and semiology, and was validated against medication load and surgical outcome.",
+  "methods_description": "Intracranial EEG (ECoG and SEEG) was recorded during invasive presurgical evaluation. Interictal and preictal 60-s clips were notch filtered at 60 Hz, band-pass filtered at 1-120 Hz, common-average referenced, resampled to 200 Hz, and filtered at 0.5-80 Hz, with noisy and white-matter contacts excluded. Ictal clips were exported from IEEG.org at the native sampling rate. Seizing channels were identified with an absolute slope algorithm, and severity was computed using non-negative matrix factorization.",
+  "license": "ODC-By-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Akash Pattnaik": {},
     "Brian Litt": {
       "orcid": "0000-0003-2732-6927"
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+    },
+    {
+      "term": "seizure severity"
+    },
+    {
+      "term": "SEEG"
+    },
+    {
+      "term": "ECoG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.26275/gc2e-qd0w",
@@ -50,6 +79,9 @@
       "award_number": "K23NS12140101A1"
     },
     {
+      "funder_name": "Burroughs Wellcome Fund"
+    },
+    {
       "funder_name": "NINDS",
       "award_number": "R01NS116504"
     },
@@ -66,9 +98,6 @@
       "award_number": "953257"
     },
     {
-      "funder_name": "Burroughs Wellcome Fund"
-    },
-    {
       "funder_name": "Pennsylvania Tobacco Fund"
     },
     {
@@ -78,14 +107,11 @@
       "funder_name": "Mirowski Family Foundation"
     }
   ],
-  "title": "Seizure severity score dataset (Pattnaik et al. 2023): processed interictal/preictal and exported ictal iEEG clips, 53 HUP patients",
-  "license": "ODC-By-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "59.96 GB (4593 files)"
   ],
@@ -98,33 +124,8 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".xlsx"
+    ".xlsx",
+    ".yml"
   ],
-  "description": "This derivative dataset redistributes intracranial EEG (SEEG/ECoG) clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, supporting the seizure severity score. It includes processed interictal and preictal clips (60 s, 200 Hz) and ictal clips exported at the native recording rate, with a per-seizure table of severity scores and clinical features. The data support quantitative comparison of seizures and their response to therapy.",
-  "methods_description": "Intracranial EEG was recorded during invasive presurgical evaluation. Interictal and preictal clips were processed with a 60 Hz notch filter, 1-120 Hz Butterworth filtering, common average reference, resampling to 200 Hz, and 0.5-80 Hz Butterworth filtering. White-matter, outside-brain and noisy SEEG contacts were excluded. Ictal clips were exported from IEEG.org at the recording sampling rate with seizure onset and end markers.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
-    },
-    {
-      "term": "seizure severity"
-    },
-    {
-      "term": "SEEG"
-    },
-    {
-      "term": "ECoG"
-    }
-  ],
-  "source_hash": "227a5670a187f6f7f3be2fdef44eebf2a4709c600e85062887ab529d53072652"
+  "source_hash": "70e80f8529eb670dd8cf0d5ea1e1b505eb404a0b48dea625fb4f08dead971649"
 }

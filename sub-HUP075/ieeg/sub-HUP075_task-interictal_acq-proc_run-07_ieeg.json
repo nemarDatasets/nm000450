@@ -3,7 +3,7 @@
   "SamplingFrequency": 200.0,
   "PowerLineFrequency": 60,
   "RecordingDuration": 60.0,
-  "RecordingType": "epoched",
+  "RecordingType": "continuous",
   "MiscChannelCount": 105,
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 0,

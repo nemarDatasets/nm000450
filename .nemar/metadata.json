@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score dataset: HUP iEEG clips (Pattnaik-2023-seizure-10.1088/1741-2552/aceca1)",
-  "description": "This derivative dataset redistributes intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania (HUP), supporting a quantitative seizure severity score. It includes 1566 clips: processed interictal and preictal clips (60 s, 200 Hz) and ictal clips exported at the recording sampling rate. A per-seizure table of severity scores and clinical and EEG annotations accompanies the clips. The data support comparing seizures and their response to therapy.",
-  "methods_description": "Intracranial EEG (ECoG and SEEG) was recorded during invasive presurgical evaluation. Interictal and preictal clips were processed with a 60 Hz notch, 1-120 Hz Butterworth filtering, common average referencing, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering. White-matter, outside-brain and noisy contacts were excluded. Ictal clips were exported from IEEG.org at the native sampling rate. Seizing channels were identified with an absolute slope algorithm, and the severity score was derived with non-negative matrix factorization.",
+  "description": "This derivative dataset redistributes intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania (HUP), accompanying the seizure severity score study. It contains 1566 clips: processed interictal and preictal clips (60 s, 200 Hz) and ictal clips exported at the original recording rate. A per-seizure table provides severity scores, seizure timing, spread and clinical semiology. The data support quantitative comparison of seizures and their response to therapy.",
+  "methods_description": "Intracranial EEG (ECoG and SEEG) was recorded during invasive presurgical evaluation. Interictal and preictal clips were processed with a 60 Hz notch filter, 1-120 Hz Butterworth bandpass, common average reference, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering, with white-matter, outside-brain and noisy contacts excluded. Ictal clips were exported from IEEG.org at the recording sampling rate. Seizure markers (EEC, UEO, end) come from the release seizure table.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,18 +90,18 @@
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "Pennsylvania Tobacco Fund"
-    },
-    {
-      "funder_name": "Thornton Foundation"
+      "funder_name": "NINDS",
+      "award_number": "DP1NS122038"
     },
     {
       "funder_name": "American Epilepsy Society",
       "award_number": "953257"
     },
     {
-      "funder_name": "NINDS",
-      "award_number": "DP1NS122038"
+      "funder_name": "Pennsylvania Tobacco Fund"
+    },
+    {
+      "funder_name": "Thornton Foundation"
     },
     {
       "funder_name": "Mirowski Family Foundation"
@@ -127,5 +127,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "d554a299172c47a249bf4701f47a7286b6a78d3c7befad86fc311b0402a81e2a"
+  "source_hash": "7ff02e347f98343acb63bb0b4ef01fa07e9d444556a5a8d57596cc4ee68c5c01"
 }

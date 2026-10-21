@@ -1,4 +1,5 @@
-Unreleased 2026-10-18
+1.0.1 2026-10-21
+  - channels.tsv units of the 253 acq-raw runs: n/a -> µV (matched against the uV EDFs of OpenNeuro ds004100); README 'Units' and channels.json updated.
   - ieeg.json of 1313 files: RecordingType epoched -> continuous (each file is one contiguous excerpt; no EpochLength or EpochLength = whole file; read_raw_bids refused them and read_epochs_bids failed).
   - README: section 'RecordingType (18 Oct 2026)'.
 

@@ -35,8 +35,11 @@ Akash Pattnaik and Brian Litt, Penn CNT, The University of Pennsylvania; publish
   (byte-identical copy of the xlsx).
 
 ## Units
-The release does not state the signal units (channels.tsv: n/a). Values are written exactly as released (float32 of the CSV
-values; every value checked); the amplitude range is consistent with microvolts (BrainVision default).
+The release does not state the signal units. The `acq-raw` clips are microvolts (channels.tsv: µV): OpenNeuro ds004100
+holds EDF exports (physical dimension uV) of the same IEEG.org recordings, and the time-matched ictal clips of HUP064 and
+HUP070 have the same scale (best-matching channels: r up to 0.96, standard-deviation ratio 0.75-0.95; the CSV clips carry
+little power above 100 Hz). The `acq-proc` clips (filtered, re-referenced and resampled by the authors) stay `n/a`. Values
+are written exactly as released (float32 of the CSV values; every value checked).
 
 ## Patient overlap with other public datasets
 - OpenNeuro ds004100 / NEMAR on004100 (HUP iEEG epilepsy dataset, raw interictal and ictal EDF from IEEG.org, CC0):

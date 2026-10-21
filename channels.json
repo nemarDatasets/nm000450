@@ -3,6 +3,6 @@
     "Description": "MISC: the release does not state per channel whether a contact is subdural (ECoG) or depth (SEEG)"
   },
   "units": {
-    "Description": "Not stated in the release (n/a). Values are written exactly as released (float32); amplitude range consistent with microvolts."
+    "Description": "acq-raw: µV (same scale as the uV EDF exports of the same IEEG.org recordings in OpenNeuro ds004100; see README 'Units'). acq-proc: not stated (n/a). Values are written exactly as released (float32)."
   }
 }

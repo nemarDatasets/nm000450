@@ -6,13 +6,19 @@ Akash Pattnaik and Brian Litt, Penn CNT, The University of Pennsylvania; publish
 "The seizure severity score: a quantitative tool for comparing seizures and their response to therapy", J Neural Eng
 2023;20(4):046026 (doi:10.1088/1741-2552/aceca1). Code: https://github.com/penn-cnt/Pattnaik-seizure-severity.
 
-**This dataset mixes PROCESSED and as-exported data; it is labelled as a derivative dataset as a whole.**
+**All clips were PROCESSED by the authors, at two levels; the dataset is labelled as a derivative dataset.**
 - `acq-proc` (task-interictal, task-preictal): the authors' **processed** clips, 60 s at 200 Hz: 60 Hz notch,
   1-120 Hz Butterworth, common average reference, polyphase resampling to 200 Hz, 0.5-80 Hz Butterworth (paper 2.2).
   These are NOT raw data.
-- `acq-raw` (task-ictal): the authors' ictal clips exported from IEEG.org at the recording sampling rate
-  (release file name `raw_signal_elec-all_period-ictal_sz-<n>.csv`), referential channels (`EEG <contact>-Ref`).
-  Neither the release nor the paper describes processing of these clips; they are as exported by the authors.
+- `acq-raw` (task-ictal): the authors' ictal clips at the recording sampling rate (release file name
+  `raw_signal_elec-all_period-ictal_sz-<n>.csv`; channel names `EEG <contact>-Ref` as in IEEG.org). Also PROCESSED:
+  60 Hz notch (second-order IIR, quality factor 30) and 1-120 Hz third-order Butterworth, both forward-backward, then
+  common average reference; not resampled (paper 2.2: "in all recordings"; authors' code `code/01-get_ictal_clips.py`
+  at commit `ba9be01`, lines 19-20, 32-34 and 100-112, where `raw_signal` names this filtered output). That script saves
+  `raw_signal_period-ictal_sz-<n>.pkl`, not these CSVs, but all 253 clips follow its time axis (sample count and first
+  sample time) and show its common average reference and the attenuation below 1 Hz and above 120 Hz; the 60 Hz dip is
+  at least 6 dB in 251 clips and 5.1 and 4.9 dB in HUP075 run-01 and HUP083 run-12, so channels.tsv gives `low_cutoff` 1
+  and `high_cutoff` 120 but no `notch`. Receipt: `code/receipts/2026-10-22_acq-raw-processing.md`.
 
 ## Contents
 - 53 patients (sub-HUP###, the HUP research numbers used by the authors and by IEEG.org), 1566 clips,
@@ -43,10 +49,13 @@ BrainVision default µV and `get_data()` returns the released numbers × 1e-6; t
 Supporting evidence for the `acq-raw` clips, not a unit statement: OpenNeuro ds004100 v1.1.3 holds EDF exports (physical
 dimension uV) of the same IEEG.org recordings. Of the 253 `acq-raw` clips, 49 have no ds004100 ictal counterpart (HUP068,
 HUP073, HUP078, HUP083, HUP132, HUP191). 40 align in time with a ds004100 ictal EDF (median same-label correlation >= 0.8 at
-4-30 Hz), and there the clip values are 0.62-0.85 times the EDF values (median 0.75). The other 164 do not match label by
-label; in 50 of them some channels correlate best (r >= 0.8) with a differently labelled ds004100 channel (HUP064: LG 53,
-55, 60 and 61 here with LG 50, 52, 57 and 58 there), so the two exports disagree on some contact labels and which one is
-right is not known. The `acq-proc` clips (filtered, re-referenced and resampled by the authors) were not compared. Receipt:
+4-30 Hz), and there the clip values are 0.62-0.85 times the EDF values (median 0.75). The clips are common-average
+referenced (see Overview), while the ds004100 sidecars state no re-reference or software filter; at 4-30 Hz the clips'
+notch and band-pass change amplitudes by less than 0.01 dB (`code/receipts/2026-10-22_acq-raw-processing.md`), so this
+slope compares differently referenced signals. The other 164 do not match label by label; in 50 of them some channels
+correlate best (r >= 0.8) with a differently labelled ds004100 channel (HUP064: LG 53, 55, 60 and 61 here with LG 50, 52,
+57 and 58 there), so the two exports disagree on some contact labels and which one is right is not known. The `acq-proc`
+clips (filtered, re-referenced and resampled by the authors) were not compared. Receipt:
 `code/receipts/2026-10-22_units-na-ds004100.md`.
 
 ## Patient overlap with other public datasets

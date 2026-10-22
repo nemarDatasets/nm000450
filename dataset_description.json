@@ -38,7 +38,7 @@
     {
       "Name": "Pattnaik et al. 2023 preprocessing (data authors)",
       "CodeURL": "https://github.com/penn-cnt/Pattnaik-seizure-severity",
-      "Description": "Paper 2.2: interictal (awake, >72 h after implant, away from seizures) and 60-s preictal clips: 60 Hz IIR notch (Q=30), 1-120 Hz 3rd-order Butterworth (forward-backward), common average reference, polyphase resampling to 200 Hz, 0.5-80 Hz 3rd-order Butterworth; white-matter/outside-brain/noisy SEEG contacts excluded. Ictal clips: IEEG.org exports at the recording rate."
+      "Description": "Paper 2.2: interictal (awake, >72 h after implant, away from seizures) and 60-s preictal clips: 60 Hz IIR notch (Q=30), 1-120 Hz 3rd-order Butterworth (forward-backward), common average reference, polyphase resampling to 200 Hz, 0.5-80 Hz 3rd-order Butterworth; white-matter/outside-brain/noisy SEEG contacts excluded. Ictal clips (01-get_ictal_clips.py): the same notch, 1-120 Hz band-pass and common average reference, at the recording rate."
     },
     {
       "Name": "NEMAR repackaging (harness/b3w13_convert_severity.py)",

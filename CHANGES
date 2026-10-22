@@ -1,5 +1,5 @@
-1.0.1 2026-10-21
-  - channels.tsv units of the 253 acq-raw runs: n/a -> µV (matched against the uV EDFs of OpenNeuro ds004100); README 'Units' and channels.json updated.
+1.0.1 2026-10-22
+  - README 'Units': units stay n/a because no source states them; how to read the values; OpenNeuro ds004100 comparison of the acq-raw clips as supporting evidence (40 of 253 clips matched, at 0.62-0.85 times the uV EDF values; 49 without a counterpart; some contact labels differ, e.g. HUP064 LG grid). channels.json units description updated; receipt in code/receipts/. Data, channels.tsv and .vhdr headers unchanged.
   - ieeg.json of 1313 files: RecordingType epoched -> continuous (each file is one contiguous excerpt; no EpochLength or EpochLength = whole file; read_raw_bids refused them and read_epochs_bids failed).
   - README: section 'RecordingType (18 Oct 2026)'.
 

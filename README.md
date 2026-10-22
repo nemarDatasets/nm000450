@@ -35,17 +35,25 @@ Akash Pattnaik and Brian Litt, Penn CNT, The University of Pennsylvania; publish
   (byte-identical copy of the xlsx).
 
 ## Units
-The release does not state the signal units. The `acq-raw` clips are microvolts (channels.tsv: µV): OpenNeuro ds004100
-holds EDF exports (physical dimension uV) of the same IEEG.org recordings, and the time-matched ictal clips of HUP064 and
-HUP070 have the same scale (best-matching channels: r up to 0.96, standard-deviation ratio 0.75-0.95; the CSV clips carry
-little power above 100 Hz). The `acq-proc` clips (filtered, re-referenced and resampled by the authors) stay `n/a`. Values
-are written exactly as released (float32 of the CSV values; every value checked).
+No source states the signal units of these clips (Pennsieve readme and manifest, Pattnaik et al. 2023, the authors' code),
+so `units` is `n/a` in every channels.tsv. Values are written exactly as released (float32 of the CSV values; every value
+checked). To read them: the .vhdr channel entries have resolution 1 and no unit, so MNE `read_raw_brainvision` applies the
+BrainVision default µV and `get_data()` returns the released numbers × 1e-6; their unit is not stated.
+
+Supporting evidence for the `acq-raw` clips, not a unit statement: OpenNeuro ds004100 v1.1.3 holds EDF exports (physical
+dimension uV) of the same IEEG.org recordings. Of the 253 `acq-raw` clips, 49 have no ds004100 ictal counterpart (HUP068,
+HUP073, HUP078, HUP083, HUP132, HUP191). 40 align in time with a ds004100 ictal EDF (median same-label correlation >= 0.8 at
+4-30 Hz), and there the clip values are 0.62-0.85 times the EDF values (median 0.75). The other 164 do not match label by
+label; in 50 of them some channels correlate best (r >= 0.8) with a differently labelled ds004100 channel (HUP064: LG 53,
+55, 60 and 61 here with LG 50, 52, 57 and 58 there), so the two exports disagree on some contact labels and which one is
+right is not known. The `acq-proc` clips (filtered, re-referenced and resampled by the authors) were not compared. Receipt:
+`code/receipts/2026-10-22_units-na-ds004100.md`.
 
 ## Patient overlap with other public datasets
 - OpenNeuro ds004100 / NEMAR on004100 (HUP iEEG epilepsy dataset, raw interictal and ictal EDF from IEEG.org, CC0):
   48 of the 53 patients here have the same HUP id there (HUP064, HUP065, HUP070, HUP074, HUP075, HUP080, HUP086, HUP087, HUP088, HUP089, HUP094, HUP105, HUP106, HUP107, HUP111, HUP112, HUP114, HUP116, HUP123, HUP126, HUP130, HUP132, HUP133, HUP134, HUP135, HUP138, HUP139, HUP140, HUP142, HUP144, HUP146, HUP148, HUP150, HUP151, HUP157, HUP158, HUP162, HUP163, HUP164, HUP166, HUP171, HUP172, HUP177, HUP181, HUP185, HUP187, HUP188, HUP190). The ictal clips of both
-  datasets come from the same IEEG.org recordings, so some seizures are likely present in both (not compared sample by
-  sample). What this dataset adds: the authors' processed interictal/preictal clips, the per-seizure severity table and
+  datasets come from the same IEEG.org recordings, so some seizures are present in both (see 'Units' for the clip-by-clip
+  comparison). What this dataset adds: the authors' processed interictal/preictal clips, the per-seizure severity table and
   patients not in ds004100. participants.tsv flags `in_ds004100` and copies age/sex/implant/therapy/Engel from ds004100.
 - NEMAR nm000438 (PennEPI): its releases do not state their HUP/IEEG.org id except PennEPI00049 = HUP173, which is not in
   this dataset; overlap otherwise undetermined (same centre).

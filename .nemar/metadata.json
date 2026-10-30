@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score dataset: HUP iEEG clips (Pattnaik-2023-seizure-10.1088/1741-2552/aceca1)",
-  "description": "This dataset provides intracranial EEG (ECoG and SEEG) clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, redistributed from Pennsieve Discover dataset 326. It contains 1566 clips (interictal, preictal and ictal) processed by the original authors, together with a per-seizure table of severity scores. The data support the seizure severity score, a quantitative tool for comparing seizures and their response to therapy.",
-  "methods_description": "Interictal and preictal 60-s clips were notch filtered at 60 Hz, band-pass filtered at 1-120 Hz, common average referenced, resampled to 200 Hz and filtered again at 0.5-80 Hz. Ictal clips were notch filtered, band-pass filtered at 1-120 Hz and common average referenced at the original recording rate. Contacts in white matter, outside the brain or noisy were excluded. The clips were repackaged as BrainVision files with BIDS sidecars.",
+  "description": "Intracranial EEG (SEEG/ECoG) clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania (HUP), redistributed from the Pennsieve Discover 'Seizure severity score' dataset. It contains 1566 clips (interictal, preictal and ictal; about 27.7 h in total) that the original authors processed, along with a per-seizure table of severity scores. The data support the seizure severity score, a quantitative tool for comparing seizures and their response to therapy.",
+  "methods_description": "Interictal and preictal 60-s clips were processed by the authors with a 60 Hz notch filter, 1-120 Hz Butterworth band-pass, common average reference, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering. Ictal clips kept the recording sampling rate and received the same notch, 1-120 Hz band-pass and common average reference. White-matter, outside-brain and noisy SEEG contacts were excluded. The clips were converted to BrainVision format with BIDS sidecars, events and scans files.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,12 +90,12 @@
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "American Epilepsy Society",
-      "award_number": "953257"
-    },
-    {
       "funder_name": "NINDS",
       "award_number": "DP1NS122038"
+    },
+    {
+      "funder_name": "American Epilepsy Society",
+      "award_number": "953257"
     },
     {
       "funder_name": "Pennsylvania Tobacco Fund"
@@ -128,5 +128,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "b533035578dd0727addb54980f44e78249062457671519d71ebc94ce6d61bab7"
+  "source_hash": "300b946a4b2926cc5f55e45ee63e0cf5653bf7d0751ad72bcd709b10edf5f8ea"
 }

@@ -1,47 +1,47 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	status
-EEG LAD 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAD 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAD 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAD 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAST 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAST 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAST 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAST 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAST 05-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LAST 06-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LFPA 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LFPA 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LFPA 05-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LFPA 06-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LMST 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LMST 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LMST 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LMST 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LPA 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LPA 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LPA 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LPST 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LPST 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LPST 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG LPST 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RAST 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RAST 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RAST 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RAST 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RFP 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RFP 05-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RFP 06-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RFPA 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RFPA 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RFPA 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RFPA 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RHD 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RHD 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RHD 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RHD 04-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RMST 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RMST 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RMST 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RPT 01-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RPT 02-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-EEG RPT 03-Ref	MISC	n/a	n/a	n/a	511.995	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
+EEG LAD 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAD 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAD 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAD 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAST 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAST 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAST 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAST 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAST 05-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LAST 06-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LFPA 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LFPA 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LFPA 05-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LFPA 06-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LMST 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LMST 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LMST 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LMST 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LPA 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LPA 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LPA 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LPST 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LPST 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LPST 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG LPST 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RAST 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RAST 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RAST 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RAST 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RFP 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RFP 05-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RFP 06-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RFPA 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RFPA 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RFPA 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RFPA 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RHD 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RHD 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RHD 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RHD 04-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RMST 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RMST 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RMST 03-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RPT 01-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RPT 02-Ref	MISC	n/a	1	120	511.995	common average	good
+EEG RPT 03-Ref	MISC	n/a	1	120	511.995	common average	good

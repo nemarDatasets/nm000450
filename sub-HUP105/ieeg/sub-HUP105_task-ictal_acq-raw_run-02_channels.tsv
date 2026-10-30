@@ -1,55 +1,55 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	status
-LAT1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LAT2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LAT3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LAT4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF5	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF6	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LMT1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LMT2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LMT3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LMT4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LP3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LP4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LP5	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LP6	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LPT1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LPT2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LPT3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LPT4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RAT2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RAT3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RAT4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RDNET1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RDNET2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RDNET3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RDNET4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RF1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RF2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RF3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RF4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RF6	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RH1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RH2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RH3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RH4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RMT1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RMT2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RMT3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RMT4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RPT1	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RPT2	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RPT3	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RPT4	MISC	n/a	n/a	n/a	499.99	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
+LAT1	MISC	n/a	1	120	499.99	common average	good
+LAT2	MISC	n/a	1	120	499.99	common average	good
+LAT3	MISC	n/a	1	120	499.99	common average	good
+LAT4	MISC	n/a	1	120	499.99	common average	good
+LF1	MISC	n/a	1	120	499.99	common average	good
+LF2	MISC	n/a	1	120	499.99	common average	good
+LF3	MISC	n/a	1	120	499.99	common average	good
+LF4	MISC	n/a	1	120	499.99	common average	good
+LF5	MISC	n/a	1	120	499.99	common average	good
+LF6	MISC	n/a	1	120	499.99	common average	good
+LH1	MISC	n/a	1	120	499.99	common average	good
+LH2	MISC	n/a	1	120	499.99	common average	good
+LH3	MISC	n/a	1	120	499.99	common average	good
+LH4	MISC	n/a	1	120	499.99	common average	good
+LMT1	MISC	n/a	1	120	499.99	common average	good
+LMT2	MISC	n/a	1	120	499.99	common average	good
+LMT3	MISC	n/a	1	120	499.99	common average	good
+LMT4	MISC	n/a	1	120	499.99	common average	good
+LP3	MISC	n/a	1	120	499.99	common average	good
+LP4	MISC	n/a	1	120	499.99	common average	good
+LP5	MISC	n/a	1	120	499.99	common average	good
+LP6	MISC	n/a	1	120	499.99	common average	good
+LPT1	MISC	n/a	1	120	499.99	common average	good
+LPT2	MISC	n/a	1	120	499.99	common average	good
+LPT3	MISC	n/a	1	120	499.99	common average	good
+LPT4	MISC	n/a	1	120	499.99	common average	good
+RA1	MISC	n/a	1	120	499.99	common average	good
+RA2	MISC	n/a	1	120	499.99	common average	good
+RA3	MISC	n/a	1	120	499.99	common average	good
+RA4	MISC	n/a	1	120	499.99	common average	good
+RAT2	MISC	n/a	1	120	499.99	common average	good
+RAT3	MISC	n/a	1	120	499.99	common average	good
+RAT4	MISC	n/a	1	120	499.99	common average	good
+RDNET1	MISC	n/a	1	120	499.99	common average	good
+RDNET2	MISC	n/a	1	120	499.99	common average	good
+RDNET3	MISC	n/a	1	120	499.99	common average	good
+RDNET4	MISC	n/a	1	120	499.99	common average	good
+RF1	MISC	n/a	1	120	499.99	common average	good
+RF2	MISC	n/a	1	120	499.99	common average	good
+RF3	MISC	n/a	1	120	499.99	common average	good
+RF4	MISC	n/a	1	120	499.99	common average	good
+RF6	MISC	n/a	1	120	499.99	common average	good
+RH1	MISC	n/a	1	120	499.99	common average	good
+RH2	MISC	n/a	1	120	499.99	common average	good
+RH3	MISC	n/a	1	120	499.99	common average	good
+RH4	MISC	n/a	1	120	499.99	common average	good
+RMT1	MISC	n/a	1	120	499.99	common average	good
+RMT2	MISC	n/a	1	120	499.99	common average	good
+RMT3	MISC	n/a	1	120	499.99	common average	good
+RMT4	MISC	n/a	1	120	499.99	common average	good
+RPT1	MISC	n/a	1	120	499.99	common average	good
+RPT2	MISC	n/a	1	120	499.99	common average	good
+RPT3	MISC	n/a	1	120	499.99	common average	good
+RPT4	MISC	n/a	1	120	499.99	common average	good

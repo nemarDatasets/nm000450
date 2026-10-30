@@ -1,98 +1,98 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	status
-LA01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LA10	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LB10	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LC09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LD09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LE08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF10	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LF11	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG10	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG11	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LG12	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH10	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-LH11	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA04	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RA10	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB01	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB02	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB03	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB05	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB06	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB07	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB08	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
-RB09	MISC	n/a	n/a	n/a	511.98	referential (as named by IEEG.org, '-Ref'); reference electrode not stated	good
+LA01	MISC	n/a	1	120	511.98	common average	good
+LA02	MISC	n/a	1	120	511.98	common average	good
+LA03	MISC	n/a	1	120	511.98	common average	good
+LA04	MISC	n/a	1	120	511.98	common average	good
+LA05	MISC	n/a	1	120	511.98	common average	good
+LA06	MISC	n/a	1	120	511.98	common average	good
+LA07	MISC	n/a	1	120	511.98	common average	good
+LA08	MISC	n/a	1	120	511.98	common average	good
+LA09	MISC	n/a	1	120	511.98	common average	good
+LA10	MISC	n/a	1	120	511.98	common average	good
+LB01	MISC	n/a	1	120	511.98	common average	good
+LB02	MISC	n/a	1	120	511.98	common average	good
+LB03	MISC	n/a	1	120	511.98	common average	good
+LB04	MISC	n/a	1	120	511.98	common average	good
+LB05	MISC	n/a	1	120	511.98	common average	good
+LB06	MISC	n/a	1	120	511.98	common average	good
+LB07	MISC	n/a	1	120	511.98	common average	good
+LB08	MISC	n/a	1	120	511.98	common average	good
+LB09	MISC	n/a	1	120	511.98	common average	good
+LB10	MISC	n/a	1	120	511.98	common average	good
+LC01	MISC	n/a	1	120	511.98	common average	good
+LC02	MISC	n/a	1	120	511.98	common average	good
+LC03	MISC	n/a	1	120	511.98	common average	good
+LC04	MISC	n/a	1	120	511.98	common average	good
+LC05	MISC	n/a	1	120	511.98	common average	good
+LC06	MISC	n/a	1	120	511.98	common average	good
+LC07	MISC	n/a	1	120	511.98	common average	good
+LC08	MISC	n/a	1	120	511.98	common average	good
+LC09	MISC	n/a	1	120	511.98	common average	good
+LD01	MISC	n/a	1	120	511.98	common average	good
+LD02	MISC	n/a	1	120	511.98	common average	good
+LD04	MISC	n/a	1	120	511.98	common average	good
+LD05	MISC	n/a	1	120	511.98	common average	good
+LD06	MISC	n/a	1	120	511.98	common average	good
+LD07	MISC	n/a	1	120	511.98	common average	good
+LD08	MISC	n/a	1	120	511.98	common average	good
+LD09	MISC	n/a	1	120	511.98	common average	good
+LE01	MISC	n/a	1	120	511.98	common average	good
+LE02	MISC	n/a	1	120	511.98	common average	good
+LE03	MISC	n/a	1	120	511.98	common average	good
+LE04	MISC	n/a	1	120	511.98	common average	good
+LE05	MISC	n/a	1	120	511.98	common average	good
+LE06	MISC	n/a	1	120	511.98	common average	good
+LE07	MISC	n/a	1	120	511.98	common average	good
+LE08	MISC	n/a	1	120	511.98	common average	good
+LF01	MISC	n/a	1	120	511.98	common average	good
+LF02	MISC	n/a	1	120	511.98	common average	good
+LF03	MISC	n/a	1	120	511.98	common average	good
+LF04	MISC	n/a	1	120	511.98	common average	good
+LF05	MISC	n/a	1	120	511.98	common average	good
+LF06	MISC	n/a	1	120	511.98	common average	good
+LF07	MISC	n/a	1	120	511.98	common average	good
+LF08	MISC	n/a	1	120	511.98	common average	good
+LF09	MISC	n/a	1	120	511.98	common average	good
+LF10	MISC	n/a	1	120	511.98	common average	good
+LF11	MISC	n/a	1	120	511.98	common average	good
+LG01	MISC	n/a	1	120	511.98	common average	good
+LG02	MISC	n/a	1	120	511.98	common average	good
+LG03	MISC	n/a	1	120	511.98	common average	good
+LG04	MISC	n/a	1	120	511.98	common average	good
+LG05	MISC	n/a	1	120	511.98	common average	good
+LG06	MISC	n/a	1	120	511.98	common average	good
+LG07	MISC	n/a	1	120	511.98	common average	good
+LG08	MISC	n/a	1	120	511.98	common average	good
+LG09	MISC	n/a	1	120	511.98	common average	good
+LG10	MISC	n/a	1	120	511.98	common average	good
+LG11	MISC	n/a	1	120	511.98	common average	good
+LG12	MISC	n/a	1	120	511.98	common average	good
+LH01	MISC	n/a	1	120	511.98	common average	good
+LH02	MISC	n/a	1	120	511.98	common average	good
+LH03	MISC	n/a	1	120	511.98	common average	good
+LH04	MISC	n/a	1	120	511.98	common average	good
+LH05	MISC	n/a	1	120	511.98	common average	good
+LH06	MISC	n/a	1	120	511.98	common average	good
+LH07	MISC	n/a	1	120	511.98	common average	good
+LH08	MISC	n/a	1	120	511.98	common average	good
+LH09	MISC	n/a	1	120	511.98	common average	good
+LH10	MISC	n/a	1	120	511.98	common average	good
+LH11	MISC	n/a	1	120	511.98	common average	good
+RA01	MISC	n/a	1	120	511.98	common average	good
+RA02	MISC	n/a	1	120	511.98	common average	good
+RA03	MISC	n/a	1	120	511.98	common average	good
+RA04	MISC	n/a	1	120	511.98	common average	good
+RA05	MISC	n/a	1	120	511.98	common average	good
+RA06	MISC	n/a	1	120	511.98	common average	good
+RA07	MISC	n/a	1	120	511.98	common average	good
+RA08	MISC	n/a	1	120	511.98	common average	good
+RA09	MISC	n/a	1	120	511.98	common average	good
+RA10	MISC	n/a	1	120	511.98	common average	good
+RB01	MISC	n/a	1	120	511.98	common average	good
+RB02	MISC	n/a	1	120	511.98	common average	good
+RB03	MISC	n/a	1	120	511.98	common average	good
+RB05	MISC	n/a	1	120	511.98	common average	good
+RB06	MISC	n/a	1	120	511.98	common average	good
+RB07	MISC	n/a	1	120	511.98	common average	good
+RB08	MISC	n/a	1	120	511.98	common average	good
+RB09	MISC	n/a	1	120	511.98	common average	good

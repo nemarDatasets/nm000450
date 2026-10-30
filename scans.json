@@ -3,7 +3,7 @@
     "Description": "interictal / preictal / ictal (release file type)"
   },
   "data_state": {
-    "Description": "processed = authors' processed 200 Hz clip (acq-proc); as exported (raw) = authors' IEEG.org export at the recording rate (acq-raw)"
+    "Description": "processed = authors' processed 200 Hz clip (acq-proc); processed (recording rate) = authors' ictal clip with 60 Hz notch, 1-120 Hz band-pass and common average reference, not resampled (acq-raw)"
   },
   "seizure_number": {
     "Description": "seizure index of the release (sz-<n>); run = n + 1"

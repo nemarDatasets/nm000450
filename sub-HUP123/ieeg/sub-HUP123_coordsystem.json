@@ -1,5 +1,5 @@
 {
-  "iEEGCoordinateSystem": "Other",
-  "iEEGCoordinateUnits": "n/a",
-  "iEEGCoordinateSystemDescription": "The release contains no electrode coordinates; electrodes.tsv lists contact names only (from the channel names), coordinates n/a."
+  "iEEGCoordinateSystem": "fsaverage",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Coordinates copied from OpenNeuro ds004100 (CC0; same HUP patient, fsaverage space) for the 28 contacts whose identity was confirmed from the signal (Oct 2026, code/jfb1030_450_ds004100_match.py); the other contacts stay n/a. ds004100's coordsystem gives units 'm', but the values are in mm (its description: FreeSurfer surface RAS of a 256x256x256 mm^3 volume). ds004100: Defined by FreeSurfer, the MRI (surface RAS) origin is at the center of a 256×256×256 mm^3 anisotropic volume (may not be in the center of the head)."
 }

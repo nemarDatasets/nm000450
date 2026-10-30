@@ -87,8 +87,22 @@ ODC-By-1.0 (Pennsieve licence field: "Open Data Commons Attribution"). Attributi
 - **Converter.** The conversion code is now in `code/` (`b3w13_convert_severity.py` + `b3w13_common.py`).
 - **Channel types.** Every channel is `MISC`: the release does not type its channels. OpenNeuro ds004100 (same HUP
   patients, same group) types the contacts of most of these patients (`SEEG`/`ECOG`) and has electrode positions for
-  them (an external review counts 47 of the 53 participants, matched by HUP id). Neither is copied here yet: the ds004100 implant must first be matched to these
-  clips channel by channel (proposal recorded for the maintainers).
+  them (an external review counts 47 of the 53 participants, matched by HUP id). Checked channel by channel in Oct 2026
+  (code/jfb1030_450_ds004100_match.py, report code/jfb1030_450_ds004100_match_report.json), against the ds004100 task-ictal
+  EDFs of the 48 shared patients:
+  - each `acq-raw` clip was aligned in time to a ds004100 ictal EDF; only clips with a mean normalised cross-correlation >= 0.9
+    over >= 10 s count (5 of the 209 `acq-raw` clips of these patients, one each in HUP074, HUP089, HUP123, HUP151, HUP188);
+  - in those clips, a contact label is confirmed when its 4-30 Hz correlation with the ds004100 channel of the same label is
+    >= 0.8, that channel is its best match among all ds004100 channels, and the margin over the second-best is >= 0.05; a lead
+    with any contact whose best match carries another label (a naming shift) is excluded entirely;
+  - **positions** of the confirmed contacts are copied from the ds004100 fsaverage electrodes.tsv into electrodes.tsv: 74
+    contacts (HUP123 28, HUP151 12, HUP188 34), coordsystem.json `fsaverage`, units mm (ds004100's coordsystem says `m`, but its
+    values and its own description, a 256x256x256 mm^3 volume, are mm). Only rows spelled as in the `acq-raw` clips are filled;
+    the `acq-proc` spellings of the same labels (e.g. `LA01` next to `LA1`) and the HUP074/HUP089 rows (their raw clips use
+    `EEG AD 01-Ref` spellings, which have no row) stay n/a. Every other contact stays n/a.
+  - **types are not copied**: ds004100 gives one type per acquisition file (every channel of an `acq-ecog` run is ECOG,
+    including EKG and depth leads such as HUP123 DNET/RDH*), so it is not a per-contact statement. Channels stay `MISC`;
+    participants.tsv `ds004100_implant` gives the implant type.
 - **Mangled channel names of HUP112 (`acq-proc`).** The release CSV headers of HUP112's processed clips carry names such
   as `LAF14`, `LAF14.1`, ... `LAF14.4`, `RAF01.1`, ...: the authors' export wrote one contact name per electrode with
   numeric suffixes (pandas-style de-duplication) instead of the contact names. They are kept as released and do not match

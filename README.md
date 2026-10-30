@@ -62,6 +62,23 @@ from each subject." (Pattnaik et al. 2023, section 2.1)
 ## Licence
 ODC-By-1.0 (Pennsieve licence field: "Open Data Commons Attribution"). Attribution: cite the dataset DOI and the paper.
 
+## Notes from an external review (Oct 2026)
+
+- **Converter.** The conversion code is now in `code/` (`b3w13_convert_severity.py` + `b3w13_common.py`).
+- **Channel types.** Every channel is `MISC`: the release does not type its channels. OpenNeuro ds004100 (same HUP
+  patients, same group) types the contacts of most of these patients (`SEEG`/`ECOG`) and has electrode positions for
+  them (an external review counts 47 of the 53 participants, matched by HUP id). Neither is copied here yet: the ds004100 implant must first be matched to these
+  clips channel by channel (proposal recorded for the maintainers).
+- **Mangled channel names of HUP112 (`acq-proc`).** The release CSV headers of HUP112's processed clips carry names such
+  as `LAF14`, `LAF14.1`, ... `LAF14.4`, `RAF01.1`, ...: the authors' export wrote one contact name per electrode with
+  numeric suffixes (pandas-style de-duplication) instead of the contact names. They are kept as released and do not match
+  contact names; do not use them for localisation.
+- **Same recordings in the IEEG Portal copy.** 28 of the 53 participants are in the private NEMAR copy of the IEEG Portal
+  Penn/HUP cohort (nm000573, same HUP id: HUP064, 065, 068, 070, 073-075, 078, 080, 083, 086-089, 094, 106, 111, 112,
+  116, 123, 126, 132-134, 139, 140, 148, 181). The `acq-raw` ictal clips are excerpts of those IEEG.org recordings (the
+  release seizure table gives each clip's IEEG.org recording and time; an external review located 113 ictal clips of 27
+  of these participants at their stated portal times). Count these seizures once across the two datasets.
+
 ## Release readme (verbatim)
 ### Objective
 Epilepsy is a neurological disorder characterized by recurrent seizures which vary widely in severity, from clinically silent to prolonged convulsions. Measuring severity is crucial for guiding therapy, particularly when complete control is not possible. Seizure diaries, the current standard for guiding therapy, are insensitive to the duration of events or the propagation of seizure activity across the brain. We present a quantitative seizure severity score that incorporates EEG and clinical data and demonstrate how it can guide epilepsy therapies.

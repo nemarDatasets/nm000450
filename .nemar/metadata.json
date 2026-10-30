@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score dataset: HUP iEEG clips (Pattnaik-2023-seizure-10.1088/1741-2552/aceca1)",
-  "description": "This derivative dataset redistributes intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania (HUP), accompanying the seizure severity score study. It contains 1566 clips: processed interictal and preictal clips (60 s, 200 Hz) and ictal clips exported at the original recording rate. A per-seizure table provides severity scores, seizure timing, spread and clinical semiology. The data support quantitative comparison of seizures and their response to therapy.",
-  "methods_description": "Intracranial EEG (ECoG and SEEG) was recorded during invasive presurgical evaluation. Interictal and preictal clips were processed with a 60 Hz notch filter, 1-120 Hz Butterworth bandpass, common average reference, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering, with white-matter, outside-brain and noisy contacts excluded. Ictal clips were exported from IEEG.org at the recording sampling rate. Seizure markers (EEC, UEO, end) come from the release seizure table.",
+  "description": "Intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania (HUP), released with the seizure severity score study. The dataset contains 1566 clips (interictal, preictal and ictal) plus a per-seizure table of severity scores and seizure timing annotations. The clips support quantitative comparison of seizures and their response to therapy. It is a NEMAR redistribution of Pennsieve Discover dataset 326 that mixes processed (interictal, preictal) and as-exported (ictal) data.",
+  "methods_description": "Clips were exported from IEEG.org recordings. Interictal and preictal 60-s clips were processed with a 60 Hz notch, 1-120 Hz Butterworth filter, common average reference, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering, with white-matter, outside-brain and noisy SEEG contacts excluded. Ictal clips were exported at the native recording sampling rate (about 500-1024 Hz) with referential channels. The data were repackaged as BrainVision files with BIDS sidecars, events and scans files.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -121,11 +121,12 @@
     ".jpg",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "7ff02e347f98343acb63bb0b4ef01fa07e9d444556a5a8d57596cc4ee68c5c01"
+  "source_hash": "3d533fe33ca7eb7b25f4eb355eef05a108fab5bef8a7e425d1427b2f3bac4289"
 }

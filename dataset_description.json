@@ -1,5 +1,5 @@
 {
-  "Name": "Seizure severity score dataset: HUP iEEG clips (Pattnaik-2023-seizure-10.1088/1741-2552/aceca1)",
+  "Name": "Seizure severity score dataset: HUP iEEG clips",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "ODC-By-1.0",
@@ -17,7 +17,7 @@
     "B L: NINDS Grants DP1NS122038, R01NS125137, the Pennsylvania Tobacco Fund, Johnathan Rothberg, Neil and Barbara Smit, and the Mirowski Family Foundation."
   ],
   "EthicsApprovals": [
-    "Data collection for research received prior approval by the HUP institutional review board and informed consent was obtained from each subject (Pattnaik et al. 2023, section 2.1)."
+    "Hospital of the University of Pennsylvania (HUP) Institutional Review Board; informed consent obtained from each subject. Quoted verbatim from Pattnaik et al. (2023), Journal of Neural Engineering 20(4):046026, doi:10.1088/1741-2552/aceca1 (PMC11250994): \"Data collection for research received prior approval by the HUP institutional review board and informed consent was obtained from each subject.\" Data Availability Statement explicitly authorizes open public release at https://discover.pennsieve.io/datasets/326 (doi:10.26275/gc2e-qd0w, ODC-By-1.0)."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.26275/gc2e-qd0w",
@@ -52,5 +52,5 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

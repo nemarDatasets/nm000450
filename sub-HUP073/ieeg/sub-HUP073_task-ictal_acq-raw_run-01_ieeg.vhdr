@@ -1,1 +1,57 @@
-/annex/objects/SHA256E-s1323--031182c35094f8354b41917576175ae8035e94421ebf0969d9f40622919f2beb.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by b3w13 (NEMAR repackaging)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-HUP073_task-ictal_acq-raw_run-01_ieeg.eeg
+MarkerFile=sub-HUP073_task-ictal_acq-raw_run-01_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=41
+SamplingInterval=1953.155518
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=EEG LFP 01-Ref,,1
+Ch2=EEG LFP 02-Ref,,1
+Ch3=EEG LFP 03-Ref,,1
+Ch4=EEG LFP 04-Ref,,1
+Ch5=EEG LIH 01-Ref,,1
+Ch6=EEG LIH 02-Ref,,1
+Ch7=EEG LIH 03-Ref,,1
+Ch8=EEG LIH 04-Ref,,1
+Ch9=EEG LIH 05-Ref,,1
+Ch10=EEG LIH 08-Ref,,1
+Ch11=EEG LLT 01-Ref,,1
+Ch12=EEG LLT 02-Ref,,1
+Ch13=EEG LLT 03-Ref,,1
+Ch14=EEG LLT 04-Ref,,1
+Ch15=EEG LOF 01-Ref,,1
+Ch16=EEG LOF 02-Ref,,1
+Ch17=EEG LOF 03-Ref,,1
+Ch18=EEG LOF 04-Ref,,1
+Ch19=EEG LOF 05-Ref,,1
+Ch20=EEG LOF 06-Ref,,1
+Ch21=EEG LOF 08-Ref,,1
+Ch22=EEG RFP 02-Ref,,1
+Ch23=EEG RFP 04-Ref,,1
+Ch24=EEG RFP 05-Ref,,1
+Ch25=EEG RFP 06-Ref,,1
+Ch26=EEG RIH 01-Ref,,1
+Ch27=EEG RIH 04-Ref,,1
+Ch28=EEG RIH 05-Ref,,1
+Ch29=EEG RIH 06-Ref,,1
+Ch30=EEG RIH 08-Ref,,1
+Ch31=EEG RLT 01-Ref,,1
+Ch32=EEG RLT 02-Ref,,1
+Ch33=EEG RLT 03-Ref,,1
+Ch34=EEG RLT 04-Ref,,1
+Ch35=EEG RLT 05-Ref,,1
+Ch36=EEG RLT 06-Ref,,1
+Ch37=EEG ROF 02-Ref,,1
+Ch38=EEG ROF 03-Ref,,1
+Ch39=EEG ROF 04-Ref,,1
+Ch40=EEG ROF 07-Ref,,1
+Ch41=EEG ROF 08-Ref,,1

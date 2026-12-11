@@ -1,1 +1,57 @@
-/annex/objects/SHA256E-s955--ac983504ea3a6ad0e54d925ce5c7ebc3d81654f2f45a9aebd8f7edaaa50aa1c7.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by b3w13 (NEMAR repackaging)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-HUP073_task-preictal_acq-proc_run-05_ieeg.eeg
+MarkerFile=sub-HUP073_task-preictal_acq-proc_run-05_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=41
+SamplingInterval=5000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=LFP01,,1
+Ch2=LFP02,,1
+Ch3=LFP03,,1
+Ch4=LFP04,,1
+Ch5=LIH01,,1
+Ch6=LIH02,,1
+Ch7=LIH03,,1
+Ch8=LIH04,,1
+Ch9=LIH05,,1
+Ch10=LIH08,,1
+Ch11=LLT01,,1
+Ch12=LLT02,,1
+Ch13=LLT03,,1
+Ch14=LLT04,,1
+Ch15=LOF01,,1
+Ch16=LOF02,,1
+Ch17=LOF03,,1
+Ch18=LOF04,,1
+Ch19=LOF05,,1
+Ch20=LOF06,,1
+Ch21=LOF08,,1
+Ch22=RFP02,,1
+Ch23=RFP04,,1
+Ch24=RFP05,,1
+Ch25=RFP06,,1
+Ch26=RIH01,,1
+Ch27=RIH04,,1
+Ch28=RIH05,,1
+Ch29=RIH06,,1
+Ch30=RIH08,,1
+Ch31=RLT01,,1
+Ch32=RLT02,,1
+Ch33=RLT03,,1
+Ch34=RLT04,,1
+Ch35=RLT05,,1
+Ch36=RLT06,,1
+Ch37=ROF02,,1
+Ch38=ROF03,,1
+Ch39=ROF04,,1
+Ch40=ROF07,,1
+Ch41=ROF08,,1

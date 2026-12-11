@@ -1,1 +1,93 @@
-/annex/objects/SHA256E-s2090--57cb230974f247fc034e93900c8a9a506e859b72eb38c6475769c0c0fb5f742c.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by b3w13 (NEMAR repackaging)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-HUP068_task-ictal_acq-raw_run-02_ieeg.eeg
+MarkerFile=sub-HUP068_task-ictal_acq-raw_run-02_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=77
+SamplingInterval=1953.155518
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=EEG LL 01-Ref,,1
+Ch2=EEG LL 02-Ref,,1
+Ch3=EEG LL 03-Ref,,1
+Ch4=EEG LL 04-Ref,,1
+Ch5=EEG LL 06-Ref,,1
+Ch6=EEG RG 01-Ref,,1
+Ch7=EEG RG 10-Ref,,1
+Ch8=EEG RG 11-Ref,,1
+Ch9=EEG RG 12-Ref,,1
+Ch10=EEG RG 14-Ref,,1
+Ch11=EEG RG 16-Ref,,1
+Ch12=EEG RG 17-Ref,,1
+Ch13=EEG RG 18-Ref,,1
+Ch14=EEG RG 19-Ref,,1
+Ch15=EEG RG 02-Ref,,1
+Ch16=EEG RG 20-Ref,,1
+Ch17=EEG RG 21-Ref,,1
+Ch18=EEG RG 22-Ref,,1
+Ch19=EEG RG 23-Ref,,1
+Ch20=EEG RG 24-Ref,,1
+Ch21=EEG RG 25-Ref,,1
+Ch22=EEG RG 26-Ref,,1
+Ch23=EEG RG 27-Ref,,1
+Ch24=EEG RG 28-Ref,,1
+Ch25=EEG RG 29-Ref,,1
+Ch26=EEG RG 03-Ref,,1
+Ch27=EEG RG 30-Ref,,1
+Ch28=EEG RG 31-Ref,,1
+Ch29=EEG RG 32-Ref,,1
+Ch30=EEG RG 33-Ref,,1
+Ch31=EEG RG 34-Ref,,1
+Ch32=EEG RG 35-Ref,,1
+Ch33=EEG RG 36-Ref,,1
+Ch34=EEG RG 37-Ref,,1
+Ch35=EEG RG 38-Ref,,1
+Ch36=EEG RG 40-Ref,,1
+Ch37=EEG RG 41-Ref,,1
+Ch38=EEG RG 42-Ref,,1
+Ch39=EEG RG 43-Ref,,1
+Ch40=EEG RG 44-Ref,,1
+Ch41=EEG RG 45-Ref,,1
+Ch42=EEG RG 46-Ref,,1
+Ch43=EEG RG 47-Ref,,1
+Ch44=EEG RG 48-Ref,,1
+Ch45=EEG RG 49-Ref,,1
+Ch46=EEG RG 05-Ref,,1
+Ch47=EEG RG 50-Ref,,1
+Ch48=EEG RG 51-Ref,,1
+Ch49=EEG RG 53-Ref,,1
+Ch50=EEG RG 54-Ref,,1
+Ch51=EEG RG 55-Ref,,1
+Ch52=EEG RG 56-Ref,,1
+Ch53=EEG RG 58-Ref,,1
+Ch54=EEG RG 59-Ref,,1
+Ch55=EEG RG 06-Ref,,1
+Ch56=EEG RG 60-Ref,,1
+Ch57=EEG RG 61-Ref,,1
+Ch58=EEG RG 63-Ref,,1
+Ch59=EEG RG 64-Ref,,1
+Ch60=EEG RG 07-Ref,,1
+Ch61=EEG RG 09-Ref,,1
+Ch62=EEG RIH 01-Ref,,1
+Ch63=EEG RIH 02-Ref,,1
+Ch64=EEG RIH 03-Ref,,1
+Ch65=EEG RIH 04-Ref,,1
+Ch66=EEG RIH 05-Ref,,1
+Ch67=EEG RIH 06-Ref,,1
+Ch68=EEG RIH 07-Ref,,1
+Ch69=EEG RIH 08-Ref,,1
+Ch70=EEG RPT 01-Ref,,1
+Ch71=EEG RPT 02-Ref,,1
+Ch72=EEG RPT 03-Ref,,1
+Ch73=EEG RPT 04-Ref,,1
+Ch74=EEG RST 01-Ref,,1
+Ch75=EEG RST 02-Ref,,1
+Ch76=EEG RST 03-Ref,,1
+Ch77=EEG RST 04-Ref,,1

@@ -1,3 +1,6 @@
+1.0.3 2026-12-11
+  - Cure .gitattributes, metadata/SourceDatasets version, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+
 1.0.2 2026-11-25
   - Removed trailing citation slug from dataset_description.json Name (now 'Seizure severity score dataset: HUP iEEG clips') and synchronized .nemar/metadata.json title.
   - Updated EthicsApprovals with verbatim HUP IRB approval, informed consent, and public-sharing Data Availability statement from Pattnaik et al. (2023, J. Neural Eng., doi:10.1088/1741-2552/aceca1).

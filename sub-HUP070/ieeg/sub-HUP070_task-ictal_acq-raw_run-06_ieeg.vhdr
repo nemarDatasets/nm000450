@@ -1,1 +1,83 @@
-/annex/objects/SHA256E-s1861--0e1f7200de4daf3d1c065617a81c84085f579aa501f3f94e98e43ca09dfee42b.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by b3w13 (NEMAR repackaging)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-HUP070_task-ictal_acq-raw_run-06_ieeg.eeg
+MarkerFile=sub-HUP070_task-ictal_acq-raw_run-06_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=67
+SamplingInterval=1953.228002
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=EEG LCZ 01-Ref,,1
+Ch2=EEG LCZ 02-Ref,,1
+Ch3=EEG LFP 02-Ref,,1
+Ch4=EEG LFP 05-Ref,,1
+Ch5=EEG LFP 06-Ref,,1
+Ch6=EEG LG 01-Ref,,1
+Ch7=EEG LG 10-Ref,,1
+Ch8=EEG LG 11-Ref,,1
+Ch9=EEG LG 12-Ref,,1
+Ch10=EEG LG 13-Ref,,1
+Ch11=EEG LG 14-Ref,,1
+Ch12=EEG LG 15-Ref,,1
+Ch13=EEG LG 16-Ref,,1
+Ch14=EEG LG 17-Ref,,1
+Ch15=EEG LG 18-Ref,,1
+Ch16=EEG LG 19-Ref,,1
+Ch17=EEG LG 20-Ref,,1
+Ch18=EEG LG 21-Ref,,1
+Ch19=EEG LG 22-Ref,,1
+Ch20=EEG LG 23-Ref,,1
+Ch21=EEG LG 24-Ref,,1
+Ch22=EEG LG 25-Ref,,1
+Ch23=EEG LG 26-Ref,,1
+Ch24=EEG LG 27-Ref,,1
+Ch25=EEG LG 28-Ref,,1
+Ch26=EEG LG 29-Ref,,1
+Ch27=EEG LG 03-Ref,,1
+Ch28=EEG LG 30-Ref,,1
+Ch29=EEG LG 31-Ref,,1
+Ch30=EEG LG 32-Ref,,1
+Ch31=EEG LG 33-Ref,,1
+Ch32=EEG LG 34-Ref,,1
+Ch33=EEG LG 35-Ref,,1
+Ch34=EEG LG 36-Ref,,1
+Ch35=EEG LG 37-Ref,,1
+Ch36=EEG LG 38-Ref,,1
+Ch37=EEG LG 39-Ref,,1
+Ch38=EEG LG 04-Ref,,1
+Ch39=EEG LG 40-Ref,,1
+Ch40=EEG LG 41-Ref,,1
+Ch41=EEG LG 42-Ref,,1
+Ch42=EEG LG 43-Ref,,1
+Ch43=EEG LG 44-Ref,,1
+Ch44=EEG LG 45-Ref,,1
+Ch45=EEG LG 46-Ref,,1
+Ch46=EEG LG 47-Ref,,1
+Ch47=EEG LG 48-Ref,,1
+Ch48=EEG LG 49-Ref,,1
+Ch49=EEG LG 05-Ref,,1
+Ch50=EEG LG 50-Ref,,1
+Ch51=EEG LG 52-Ref,,1
+Ch52=EEG LG 53-Ref,,1
+Ch53=EEG LG 54-Ref,,1
+Ch54=EEG LG 55-Ref,,1
+Ch55=EEG LG 56-Ref,,1
+Ch56=EEG LG 59-Ref,,1
+Ch57=EEG LG 06-Ref,,1
+Ch58=EEG LG 60-Ref,,1
+Ch59=EEG LG 61-Ref,,1
+Ch60=EEG LG 62-Ref,,1
+Ch61=EEG LG 63-Ref,,1
+Ch62=EEG LG 64-Ref,,1
+Ch63=EEG LG 07-Ref,,1
+Ch64=EEG LG 08-Ref,,1
+Ch65=EEG LG 09-Ref,,1
+Ch66=EEG LST 03-Ref,,1
+Ch67=EEG LST 04-Ref,,1

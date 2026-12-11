@@ -1,1 +1,62 @@
-/annex/objects/SHA256E-s1058--53ad17adbb54806db29a9be04cf6af8d7b908685b011d10cbec2ea5d286008c7.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by b3w13 (NEMAR repackaging)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-HUP088_task-interictal_acq-proc_run-11_ieeg.eeg
+MarkerFile=sub-HUP088_task-interictal_acq-proc_run-11_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=46
+SamplingInterval=5000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=LAD01,,1
+Ch2=LAD02,,1
+Ch3=LAD03,,1
+Ch4=LAD04,,1
+Ch5=LAST01,,1
+Ch6=LAST02,,1
+Ch7=LAST03,,1
+Ch8=LAST04,,1
+Ch9=LAST05,,1
+Ch10=LAST06,,1
+Ch11=LFPA03,,1
+Ch12=LFPA04,,1
+Ch13=LFPA05,,1
+Ch14=LFPA06,,1
+Ch15=LMST01,,1
+Ch16=LMST02,,1
+Ch17=LMST03,,1
+Ch18=LMST04,,1
+Ch19=LPA01,,1
+Ch20=LPA03,,1
+Ch21=LPA04,,1
+Ch22=LPST01,,1
+Ch23=LPST02,,1
+Ch24=LPST03,,1
+Ch25=LPST04,,1
+Ch26=RAST01,,1
+Ch27=RAST02,,1
+Ch28=RAST03,,1
+Ch29=RAST04,,1
+Ch30=RFP03,,1
+Ch31=RFP05,,1
+Ch32=RFP06,,1
+Ch33=RFPA01,,1
+Ch34=RFPA02,,1
+Ch35=RFPA03,,1
+Ch36=RFPA04,,1
+Ch37=RHD01,,1
+Ch38=RHD02,,1
+Ch39=RHD03,,1
+Ch40=RHD04,,1
+Ch41=RMST01,,1
+Ch42=RMST02,,1
+Ch43=RMST03,,1
+Ch44=RPT01,,1
+Ch45=RPT02,,1
+Ch46=RPT03,,1

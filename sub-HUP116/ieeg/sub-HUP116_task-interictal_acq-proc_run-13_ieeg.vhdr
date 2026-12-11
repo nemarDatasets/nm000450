@@ -1,1 +1,62 @@
-/annex/objects/SHA256E-s1072--48658989fbb47da6bef9dc2cdeae9676100f5c7e6fb754f4b5fdffa17f2db171.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by b3w13 (NEMAR repackaging)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-HUP116_task-interictal_acq-proc_run-13_ieeg.eeg
+MarkerFile=sub-HUP116_task-interictal_acq-proc_run-13_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=46
+SamplingInterval=5000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=LAF01,,1
+Ch2=LAF02,,1
+Ch3=LAF03,,1
+Ch4=LAF04,,1
+Ch5=RA01,,1
+Ch6=RA02,,1
+Ch7=RA03,,1
+Ch8=RA04,,1
+Ch9=RAF-A02,,1
+Ch10=RAF-A03,,1
+Ch11=RAF-A04,,1
+Ch12=RAF-B01,,1
+Ch13=RAF-B02,,1
+Ch14=RAF-C01,,1
+Ch15=RAF-C02,,1
+Ch16=RAF-C03,,1
+Ch17=RAF-C04,,1
+Ch18=RC-A01,,1
+Ch19=RC-A02,,1
+Ch20=RC-A03,,1
+Ch21=RC-A04,,1
+Ch22=RC-B01,,1
+Ch23=RC-B02,,1
+Ch24=RC-B03,,1
+Ch25=RC-B04,,1
+Ch26=RC-C01,,1
+Ch27=RC-C02,,1
+Ch28=RC-C03,,1
+Ch29=RC-C04,,1
+Ch30=RH01,,1
+Ch31=RH02,,1
+Ch32=RH03,,1
+Ch33=RH04,,1
+Ch34=RP-A01,,1
+Ch35=RP-A02,,1
+Ch36=RP-A03,,1
+Ch37=RP-A04,,1
+Ch38=RP-B02,,1
+Ch39=RPF-A01,,1
+Ch40=RPF-A02,,1
+Ch41=RPF-A03,,1
+Ch42=RPF-A04,,1
+Ch43=RPF-B01,,1
+Ch44=RPF-B02,,1
+Ch45=RPF-B03,,1
+Ch46=RPF-B04,,1

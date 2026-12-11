@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score dataset: HUP iEEG clips",
-  "description": "Intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, released to support the seizure severity score. The dataset has 1566 clips totalling 27.68 hours: interictal, preictal and ictal. Interictal and preictal clips are 60 s and were processed by the authors; ictal clips are filtered and common-average referenced at the recording sampling rate. Per-seizure tables give the severity scores, seizure timing markers and related annotations. This is a BIDS repackaging of Pennsieve Discover dataset 326.",
-  "methods_description": "Interictal and preictal clips were processed with a 60 Hz notch filter, 1-120 Hz Butterworth band-pass, common average reference, polyphase resampling to 200 Hz and a 0.5-80 Hz Butterworth filter. Ictal clips were notch filtered, band-pass filtered at 1-120 Hz and common-average referenced at the recording sampling rate. White-matter, outside-brain and noisy SEEG contacts were excluded. Data came from IEEG.org recordings and were converted to BrainVision format with BIDS sidecars.",
+  "description": "Intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, redistributed as a derivative dataset from the Pennsieve Discover seizure severity score release. It contains 1566 clips (interictal, preictal and ictal; 27.68 h) that the original authors processed, plus a per-seizure table of severity scores and annotations. The data support quantitative comparison of seizures and their response to therapy.",
+  "methods_description": "Interictal and preictal 60-s clips were processed with a 60 Hz notch, 1-120 Hz Butterworth band-pass, common average reference, resampling to 200 Hz and a 0.5-80 Hz Butterworth filter. Ictal clips were notch filtered, band-pass filtered at 1-120 Hz and common-average referenced at the recording sampling rate. Contacts in white matter, outside the brain or noisy were excluded from SEEG recordings. Data originate from IEEG.org recordings and were repackaged into BrainVision format with BIDS sidecars.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,18 +90,18 @@
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "Pennsylvania Tobacco Fund"
-    },
-    {
-      "funder_name": "Thornton Foundation"
-    },
-    {
       "funder_name": "American Epilepsy Society",
       "award_number": "953257"
     },
     {
       "funder_name": "NINDS",
       "award_number": "DP1NS122038"
+    },
+    {
+      "funder_name": "Pennsylvania Tobacco Fund"
+    },
+    {
+      "funder_name": "Thornton Foundation"
     },
     {
       "funder_name": "Mirowski Family Foundation"
@@ -128,5 +128,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "815188eb9d6b5addbe60057f9f84338bed6ff8af84ebfd8bc76475137ba2be37"
+  "source_hash": "2665575d810b940ec476f053f31775796a5a09155ddc19e9b52240124e2504fd"
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score dataset: HUP iEEG clips",
-  "description": "Intracranial EEG clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, supporting the seizure severity score. The dataset has 1566 clips (about 27.7 h): interictal, preictal and ictal. The authors filtered and re-referenced all clips. A per-seizure table gives severity scores and annotations of seizure onset and end. It is a NEMAR redistribution of Pennsieve Discover dataset 326.",
-  "methods_description": "Clips were taken from IEEG.org recordings of ECoG/SEEG. Interictal and preictal clips (60 s) were processed with a 60 Hz notch, 1-120 Hz Butterworth band-pass, common average reference, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering. Ictal clips kept the recording sampling rate and received the notch, 1-120 Hz band-pass and common average reference. White-matter, outside-brain and noisy SEEG contacts were excluded.",
+  "description": "This derivative dataset contains intracranial EEG (ECoG/SEEG) clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, accompanying the seizure severity score study. It includes 1566 clips (about 27.7 h) covering interictal, preictal and ictal periods, with per-seizure severity annotations. Clips were filtered and common-average referenced by the original authors. The data are a NEMAR redistribution of Pennsieve Discover dataset 326.",
+  "methods_description": "Interictal and preictal 60-s clips were processed with a 60 Hz notch, 1-120 Hz Butterworth band-pass, common average reference, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering. Ictal clips were notch filtered, band-passed at 1-120 Hz and common-average referenced at the original recording sampling rate. White-matter, outside-brain and noisy SEEG contacts were excluded.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -128,5 +128,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "a1f16e348bc4d3130ca274a106178706b09dd3876af86ffd7cf7721b93345834"
+  "source_hash": "a3696cf2a667eb54f7619b8d5a2a6e2e03730ef0731de8b7a0f761a66fe1327a"
 }

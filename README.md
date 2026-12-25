@@ -1,5 +1,7 @@
 # Seizure severity score dataset (Pattnaik et al. 2023): HUP iEEG clips (derivative dataset, mixed processing)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview
 NEMAR redistribution of Pennsieve Discover dataset 326, version 1 ("Seizure severity score", doi:10.26275/gc2e-qd0w;
 Akash Pattnaik and Brian Litt, Penn CNT, The University of Pennsylvania; published 2023-07). Data for Pattnaik AR et al.,

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score dataset: HUP iEEG clips",
-  "description": "This derivative dataset contains intracranial EEG (ECoG/SEEG) clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, accompanying the seizure severity score study. It includes 1566 clips (about 27.7 h) covering interictal, preictal and ictal periods, with per-seizure severity annotations. Clips were filtered and common-average referenced by the original authors. The data are a NEMAR redistribution of Pennsieve Discover dataset 326.",
-  "methods_description": "Interictal and preictal 60-s clips were processed with a 60 Hz notch, 1-120 Hz Butterworth band-pass, common average reference, resampling to 200 Hz and 0.5-80 Hz Butterworth filtering. Ictal clips were notch filtered, band-passed at 1-120 Hz and common-average referenced at the original recording sampling rate. White-matter, outside-brain and noisy SEEG contacts were excluded.",
+  "description": "A derivative intracranial EEG dataset of 1566 clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, supporting the seizure severity score. It includes processed interictal, preictal and ictal clips (27.68 h in total) with a per-seizure severity table. The clips were filtered and re-referenced by the original authors, and the data were redistributed from Pennsieve Discover dataset 326 in BIDS format.",
+  "methods_description": "Interictal and preictal 60-s clips were processed with a 60 Hz notch, 1-120 Hz Butterworth band-pass, common average reference, resampling to 200 Hz and a 0.5-80 Hz Butterworth filter. Ictal clips were notch-filtered, band-pass filtered (1-120 Hz) and common-average referenced at the original recording sampling rate. Noisy and white-matter SEEG contacts were excluded. Seizure markers (EEC, UEO, end) come from the release seizure table.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,18 +90,18 @@
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "Pennsylvania Tobacco Fund"
-    },
-    {
-      "funder_name": "Thornton Foundation"
+      "funder_name": "NINDS",
+      "award_number": "DP1NS122038"
     },
     {
       "funder_name": "American Epilepsy Society",
       "award_number": "953257"
     },
     {
-      "funder_name": "NINDS",
-      "award_number": "DP1NS122038"
+      "funder_name": "Pennsylvania Tobacco Fund"
+    },
+    {
+      "funder_name": "Thornton Foundation"
     },
     {
       "funder_name": "Mirowski Family Foundation"
@@ -113,20 +113,17 @@
     "ieeg"
   ],
   "sizes": [
-    "59.96 GB (4593 files)"
+    "10.45 GB (3077 files)"
   ],
   "formats": [
-    ".csv",
     ".eeg",
-    ".jpg",
     ".json",
     ".md",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".xlsx",
     ".yml"
   ],
-  "source_hash": "a3696cf2a667eb54f7619b8d5a2a6e2e03730ef0731de8b7a0f761a66fe1327a"
+  "source_hash": "4dddc08fcd61ad78faed339fc609df70f20eca28efce4e7cff78672c15370020"
 }

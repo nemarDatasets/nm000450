@@ -63,7 +63,7 @@
     "Description": "samples per channel"
   },
   "source_file": {
-    "Description": "release file in sourcedata/pennsieve-326-v1"
+    "Description": "Relative path in Pennsieve Discover dataset 326, version 1. The source CSVs are available upstream."
   },
   "source_sha256": {
     "Description": "SHA-256 of the release file"

@@ -14,7 +14,7 @@ Originals (CSV hard-linked, xlsx with docProps day 01) in sourcedata/pennsieve-3
 import collections, concurrent.futures as cf, datetime as dt, hashlib, io, json, os, re, shutil, sys, urllib.request, zipfile
 import numpy as np, pandas as pd
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005"
+R = os.path.abspath(os.environ["SEVERITY_ROOT"])
 sys.path.insert(0, f"{R}/harness")
 from b3w13_common import wjson, wtsv, write_bv, read_bv
 
@@ -22,7 +22,7 @@ W = f"{R}/work/w4-hup-severity"; S = f"{W}/sourcedata_dl/files"; T = f"{W}/bids"
 if os.path.exists(f"{T}/.nemar") or os.path.exists(f"{T}/.git"):
     sys.exit("tree already under NEMAR/git control; refusing to rebuild")
 if os.path.exists(T):
-    shutil.rmtree(T)
+    sys.exit("Use a fresh output directory")
 os.makedirs(T)
 SZ = pd.read_excel(f"{D}/seizure_metadata_with_severity.xlsx")
 SZ["Patient"] = SZ["Patient"].astype(str).str.strip()
@@ -294,13 +294,10 @@ values; every value checked); the amplitude range is consistent with microvolts 
 
 ## Patient overlap with other public datasets
 - OpenNeuro ds004100 / NEMAR on004100 (HUP iEEG epilepsy dataset, raw interictal and ictal EDF from IEEG.org, CC0):
-  {len(overl)} of the {len(by_pt)} patients here have the same HUP id there ({', '.join(overl)}). The ictal clips of both
+  {len(overl)} of the {len(by_pt)} patients here have the same HUP id there. The ictal clips of both
   datasets come from the same IEEG.org recordings, so some seizures are likely present in both (not compared sample by
   sample). What this dataset adds: the authors' processed interictal/preictal clips, the per-seizure severity table and
   patients not in ds004100. participants.tsv flags `in_ds004100` and copies age/sex/implant/therapy/Engel from ds004100.
-- NEMAR nm000438 (PennEPI): its releases do not state their HUP/IEEG.org id except PennEPI00049 = HUP173, which is not in
-  this dataset; overlap otherwise undetermined (same centre).
-- NEMAR nm000407 (normative sleep/wake atlas) uses Penn RID codes without a HUP mapping; overlap undetermined.
 - Pennsieve 179 (HUP Interictal iEEG Atlas, separate NEMAR dataset) numbers its patients 1-60 without HUP ids; overlap
   undetermined.
 

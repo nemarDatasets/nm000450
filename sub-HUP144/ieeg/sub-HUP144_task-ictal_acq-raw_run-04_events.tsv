@@ -1,3 +1,4 @@
 onset	duration	trial_type	sample
+0	0	seizure_EEC	0
 19.999546	0	seizure_UEO	10240
 98.999546	0	seizure_end	50687

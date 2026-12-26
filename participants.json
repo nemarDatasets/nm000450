@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Pseudonymous research label for the participant in the Pennsieve release."
+  },
   "n_interictal": {
     "Description": "interictal clips in this dataset"
   },

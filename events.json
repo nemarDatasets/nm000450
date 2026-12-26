@@ -1,0 +1,13 @@
+{
+  "sample": {
+    "Description": "Zero-based index of the nearest sample in this clip."
+  },
+  "trial_type": {
+    "Description": "Seizure landmark from the Pennsieve seizure table.",
+    "Levels": {
+      "seizure_EEC": "Earliest electrographic change",
+      "seizure_UEO": "Unequivocal electrographic onset",
+      "seizure_end": "Seizure end"
+    }
+  }
+}

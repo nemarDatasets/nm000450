@@ -1,9 +1,3 @@
-# Absolute paths in `code/` (close-out, 3 Nov 2026)
+# Conversion paths
 
-The conversion scripts were run on Voyager (SDSC) inside Kubernetes Jobs and keep the paths of that environment. They are listed here instead of being edited, so the scripts stay exactly as run. To re-run a script, replace each path with the location named in the last column.
-
-| file | line | path as written | what it is / what to use |
-|---|---|---|---|
-| `code/b3w13_convert_severity.py` | 17 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/b3w13_convert_severity.py` | 21 | `/work/w4-hup-severity` | scratch directory inside the Kubernetes Job (emptyDir); any temporary directory works |
-| `code/b3w13_convert_severity.py` | 252 | `harness/b3w13_convert_severity.py` | shipped here as `code/b3w13_convert_severity.py` |
+Set `SEVERITY_ROOT` to a workspace containing `work/w4-hup-severity/sourcedata_dl/files` with the unpacked Pennsieve release. The converter writes a fresh `work/w4-hup-severity/bids` directory and refuses to overwrite an existing tree. Run the script with its sibling helper module available. The original conversion predates later curation in CHANGES.

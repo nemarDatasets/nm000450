@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seizure severity score · Recording quality</title>
+<style>body{max-width:48rem;margin:5vh auto;padding:0 5%;font:17px/1.55 system-ui;color:#173548}h1,h2{line-height:1.2}strong{color:#9c301c}table{border-collapse:collapse;width:100%}td,th{padding:.65rem .15rem;text-align:left;border-bottom:1px solid #cad9df}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}small{color:#536970}</style>
+<main><small>SEIZURE SEVERITY SCORE · INTRACRANIAL EEG</small>
+<h1>Recording quality</h1><strong>QC failed on 72 interictal clips</strong>
+<p>The NeuralReport recording probe loaded all 1,566 clips from 53 participants (27.68 hours). The failed probe stopped dashboard generation. This page summarizes the failure and a separate check of every sample.</p>
+<h2>Full-sample assessment</h2>
+<table><thead><tr><th>Signal condition</th><th>Clips</th></tr></thead><tbody>
+<tr><td>All channels show variation</td><td>1,488</td></tr>
+<tr><td>Only some channels show variation</td><td>6</td></tr>
+<tr><td>All samples are NaN</td><td>63</td></tr>
+<tr><td>No channel shows variation despite finite values</td><td>9</td></tr></tbody></table>
+<h2>Implications for analysis</h2>
+<p>Exclude the 72 failed clips (1.20 hours). The remaining 1,494 clips have distinct signal checksums and total 26.48 hours. Six of these clips contain 24 additional unusable channels. Check the status column of the channel tables before analysis.</p>
+<p>Regenerating the float32 signals from the source CSVs reproduced all deposited checksums, including those of the failed clips.</p></main></html>

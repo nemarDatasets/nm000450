@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score (Pattnaik et al., 2023)",
-  "description": "A derivative intracranial EEG dataset of 1566 clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania, supporting the seizure severity score. It includes processed interictal, preictal and ictal clips (27.68 h in total) with a per-seizure severity table. The clips were filtered and re-referenced by the original authors, and the data were redistributed from Pennsieve Discover dataset 326 in BIDS format.",
-  "methods_description": "Interictal and preictal 60-s clips were processed with a 60 Hz notch, 1-120 Hz Butterworth band-pass, common average reference, resampling to 200 Hz and a 0.5-80 Hz Butterworth filter. Ictal clips were notch-filtered, band-pass filtered (1-120 Hz) and common-average referenced at the original recording sampling rate. Noisy and white-matter SEEG contacts were excluded. Seizure markers (EEC, UEO, end) come from the release seizure table.",
+  "description": "A derivative intracranial EEG dataset of 1,566 processed BrainVision clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania. It contains interictal, preictal and ictal signals together with seizure severity measures and annotated electrographic landmarks. The data are a BIDS conversion of the Pennsieve Seizure Severity Score release and include quality-control flags for failed clips.",
+  "methods_description": "Clips were filtered with a 60 Hz notch and a 1-120 Hz Butterworth band-pass, then common average referenced. Interictal and preictal 60-second windows were resampled to 200 Hz and filtered at 0.5-80 Hz. Ictal clips were kept at the recording rate (about 500, 512 or 1,024 Hz). Pennsieve CSV signals were converted to multiplexed BrainVision float32 files.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -117,6 +117,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -125,5 +126,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4dddc08fcd61ad78faed339fc609df70f20eca28efce4e7cff78672c15370020"
+  "source_hash": "b1620d94818a93ddef971589bc40e8ef6c844740c04bd52b08db018710953dad"
 }

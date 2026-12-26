@@ -1,6 +1,12 @@
+1.0.8	2026-12-26
+  - Recount retained clips in participants.tsv and document 988 interictal, 253 preictal and 253 ictal clips in the README.
+  - Correct the exclusion history, duration, channel counts, checksum count and NeuralReport outcome. Clarify partial overlap with OpenNeuro ds004100.
+  - Link the full ODC-By-1.0 text alongside the licence notice.
+
 1.0.7	2026-12-26
-  - Include the full ODC-By-1.0 text and describe the file layout, channel counts and sampling rates.
-  - Align the conversion title and update references to the coordinate matching script. No signal changes.
+  - Update the ODC-By-1.0 notice and describe the file layout, channel counts and sampling rates.
+  - Align the conversion title and update references to the coordinate matching script.
+  - Exclude 72 interictal clips (63 all-NaN and nine flat) with their sidecars and scans rows. Regenerate NeuralReport for the remaining 1,494 recordings.
 
 1.0.6	2026-12-26
   - Cite Pennsieve 326 v1, quote the study approval and clarify the clip inventory, repeated signals, source omissions and processing.
@@ -33,4 +39,3 @@
 
 1.0.0	2026-10-01
   - NEMAR redistribution of Pennsieve Discover dataset 326 v1 (doi:10.26275/gc2e-qd0w) as a BIDS derivative dataset.
-- Excluded 72 upstream `task-interictal_acq-proc` segments that were 100% NaN (63) or 100% flatline (9); 1,494 valid SEEG recordings remain.

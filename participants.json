@@ -3,7 +3,7 @@
     "Description": "Pseudonymous research label for the participant in the Pennsieve release."
   },
   "n_interictal": {
-    "Description": "interictal clips in this dataset"
+    "Description": "Number of retained interictal clips after exclusion of all-NaN and flat clips."
   },
   "n_preictal": {
     "Description": "preictal clips"

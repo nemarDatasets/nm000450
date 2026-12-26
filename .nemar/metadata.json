@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score (Pattnaik et al., 2023)",
-  "description": "A derivative intracranial EEG dataset of 1566 processed BrainVision clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania. It includes interictal, preictal and ictal recordings from SEEG and ECoG, together with seizure severity measures. The data were converted from the Pennsieve release of the seizure severity score study into BIDS, with channel, event and quality-control metadata.",
-  "methods_description": "Clips were filtered with a 60 Hz notch and a 1-120 Hz Butterworth band-pass, then re-referenced to the common average. Interictal and preictal 60-second windows were resampled to 200 Hz and filtered at 0.5-80 Hz. Ictal clips retain their original recording rates of about 500, 512 or 1024 Hz. Pennsieve CSV signals were converted to multiplexed BrainVision float32 files.",
+  "description": "A derivative intracranial EEG (SEEG/ECoG) dataset of 1,494 processed BrainVision clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania. It includes interictal, preictal and ictal clips together with seizure severity measures, originally released for the seizure severity score, a quantitative tool for comparing seizures and their response to therapy. The BIDS conversion documents quality control, including excluded degenerate recordings, and the overlap with OpenNeuro ds004100.",
+  "methods_description": "Interictal and 60-s preictal clips were notch filtered at 60 Hz, band-pass filtered at 1-120 Hz, common average referenced, resampled to 200 Hz and filtered at 0.5-80 Hz. Ictal clips were notch filtered, band-pass filtered and re-referenced at the original recording rate. Source CSV signals were converted to multiplexed BrainVision float32 files with BIDS event and channel metadata.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,18 +90,18 @@
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "NINDS",
-      "award_number": "DP1NS122038"
+      "funder_name": "Pennsylvania Tobacco Fund"
+    },
+    {
+      "funder_name": "Thornton Foundation"
     },
     {
       "funder_name": "American Epilepsy Society",
       "award_number": "953257"
     },
     {
-      "funder_name": "Pennsylvania Tobacco Fund"
-    },
-    {
-      "funder_name": "Thornton Foundation"
+      "funder_name": "NINDS",
+      "award_number": "DP1NS122038"
     },
     {
       "funder_name": "Mirowski Family Foundation"
@@ -126,5 +126,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ca444c14abc4440f0cbd1f34116fcc1a73df62dee26908dc1fb785186e6dda9a"
+  "source_hash": "e893cc19bba90de91f2e42be6b152f6a05e1d8708051b6f38f95eb704ab24cb8"
 }

@@ -1,12 +1,12 @@
 # Seizure severity score (Pattnaik et al., 2023)
 
-This derivative iEEG dataset contains 1566 processed BrainVision clips from 53 patients at the Hospital of the University of Pennsylvania (HUP). It includes interictal, preictal and ictal signals and seizure severity measures.
+This derivative iEEG dataset contains 1494 processed BrainVision clips from 53 patients at the Hospital of the University of Pennsylvania (HUP). It includes interictal, preictal and ictal signals and seizure severity measures.
 
 ## Source
 
 Akash Pattnaik and Brian Litt, *Seizure severity score*, Pennsieve Discover dataset 326, version 1 (2023). https://discover.pennsieve.io/datasets/326/version/1 · https://doi.org/10.26275/gc2e-qd0w
 
-The release table describes 256 seizures from 54 patients. One patient with three seizures has no signal folder. All 1,566 signal CSVs in the release were converted. The corresponding 253 seizures have paired preictal and ictal clips. The scans tables carry seizure measures and source file checksums. Original CSVs, the workbook, cover image and other source files remain available upstream and are omitted here.
+The release table describes 256 seizures from 54 patients. One patient with three seizures has no signal folder. All 1,494 signal CSVs in the release were converted. The corresponding 253 seizures have paired preictal and ictal clips. The scans tables carry seizure measures and source file checksums. Original CSVs, the workbook, cover image and other source files remain available upstream and are omitted here.
 
 ## File layout
 
@@ -30,7 +30,7 @@ Ictal events use zero-based sample indices. BrainVision marker positions are one
 
 **QC failed for 72 interictal clips.** In 63 clips all samples are NaN. Nine more have finite values but no channel varies. Exclude these 72 clips from analysis. The remaining 1,494 clips have distinct signal checksums and total 26.48 hours. Six of them have 24 additional unusable channels. Across all clips, 6,692 of 155,970 channel rows are marked bad because they have no finite samples or no variation among finite samples. A good status only indicates that the channel passed this check.
 
-Recreating the float32 recordings from the source CSVs reproduced all 1,566 deposited checksums. The [QC failure summary](derivatives/neuralreport/report.html) reports the NeuralReport probe results and a separate full-sample check. The failed probe prevented standard dashboard generation.
+Recreating the float32 recordings from the source CSVs reproduced all 1,494 deposited checksums. The [QC failure summary](derivatives/neuralreport/report.html) reports the NeuralReport probe results and a separate full-sample check. The failed probe prevented standard dashboard generation.
 
 ## Units
 
@@ -53,3 +53,7 @@ The HUP research codes are pseudonyms. The hospital retains the linkage key.
 ## Licence and citation
 
 Pennsieve distributes version 1 under the [Open Data Commons Attribution License v1.0](https://opendatacommons.org/licenses/by/1.0/) (ODC-By-1.0). Cite the dataset above and Pattnaik et al., *The seizure severity score: a quantitative tool for comparing seizures and their response to therapy*, https://doi.org/10.1088/1741-2552/aceca1.
+
+## Excluded degenerate recordings
+
+During BIDS curation and signal QC, 72 upstream `task-interictal_acq-proc` segments containing 100% NaN (63 runs) or 100% flatline/zero samples (9 runs) were excluded across `sub-HUP070`, `sub-HUP074`, `sub-HUP075`, `sub-HUP078`, `sub-HUP086`, `sub-HUP087`, `sub-HUP089`, `sub-HUP105`, `sub-HUP132`, `sub-HUP134`, `sub-HUP140`, `sub-HUP144`, and `sub-HUP146`, leaving **1,494** valid SEEG recordings across 53 subjects.

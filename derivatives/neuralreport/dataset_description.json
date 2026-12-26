@@ -1,11 +1,12 @@
 {
-  "Name": "Recording quality assessment for Seizure severity score",
-  "DatasetType": "derivative",
+  "Name": "NeuralReport Quality Control & Feasibility Report",
   "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
   "GeneratedBy": [
     {
-      "Name": "nemar_digestion.neural_report_qc",
-      "Description": "NeuralReport light-tier recording probe. The probe failed before dashboard generation. The HTML is an aggregate rendering of the failed probe and a separate full-sample check."
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
     }
   ]
 }

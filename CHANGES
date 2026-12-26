@@ -33,3 +33,4 @@
 
 1.0.0	2026-10-01
   - NEMAR redistribution of Pennsieve Discover dataset 326 v1 (doi:10.26275/gc2e-qd0w) as a BIDS derivative dataset.
+- Excluded 72 upstream `task-interictal_acq-proc` segments that were 100% NaN (63) or 100% flatline (9); 1,494 valid SEEG recordings remain.

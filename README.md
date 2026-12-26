@@ -1,12 +1,16 @@
 # Seizure severity score (Pattnaik et al., 2023)
 
-This derivative iEEG dataset contains 1,566 processed BrainVision clips from 53 patients at the Hospital of the University of Pennsylvania (HUP). It includes interictal, preictal and ictal signals and seizure severity measures.
+This derivative iEEG dataset contains 1566 processed BrainVision clips from 53 patients at the Hospital of the University of Pennsylvania (HUP). It includes interictal, preictal and ictal signals and seizure severity measures.
 
 ## Source
 
 Akash Pattnaik and Brian Litt, *Seizure severity score*, Pennsieve Discover dataset 326, version 1 (2023). https://discover.pennsieve.io/datasets/326/version/1 · https://doi.org/10.26275/gc2e-qd0w
 
 The release table describes 256 seizures from 54 patients. One patient with three seizures has no signal folder. All 1,566 signal CSVs in the release were converted. The corresponding 253 seizures have paired preictal and ictal clips. The scans tables carry seizure measures and source file checksums. Original CSVs, the workbook, cover image and other source files remain available upstream and are omitted here.
+
+## File layout
+
+Each `sub-*/ieeg/` directory contains BrainVision header, marker and signal files, recording metadata and channel tables. The number of channels per clip ranges from 36 to 169. For example, 68 clips have 79 channels. The processed windows use 200 Hz. Examples of ictal sampling rates are 499.99 Hz, 511.99 Hz and 1023.99 Hz. Use the individual JSON sidecar for the exact rate.
 
 ## Clips and processing
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jfb1030 fix-all (Oct 2026), nm000450 (Julien Gadonneix #2, #4): channel types and positions from OpenNeuro ds004100, ONLY for
+"""Coordinate matching (Oct 2026): channel types and positions from OpenNeuro ds004100, ONLY for
 contacts whose identity is confirmed channel by channel from the signal.
 Inputs: the nm000450 clone, its content tree (acq-raw .vhdr/.eeg), and ds004100 (CC0) task-ictal EDFs + channels.tsv +
 space-fsaverage electrodes/coordsystem of the 47 patients with the same HUP id.
@@ -14,7 +14,7 @@ Writes (with --write), per patient with accepted labels: channels.tsv `type` (MI
 in every run of the patient, _ieeg.json channel counts, electrodes.tsv x/y/z for accepted labels present in the ds004100
 fsaverage electrodes.tsv, coordsystem.json = ds004100's (fsaverage) with a description. Everything else stays n/a / MISC.
 Lead rule: labels on a lead (label prefix) with any contradicted contact are dropped as well.
-Usage: jfb1030_450_ds004100_match.py <clone> <tree> <ds004100> <report.json> [--write]"""
+Usage: ds004100_match.py <clone> <tree> <ds004100> <report.json> [--write]"""
 import csv, glob, importlib.util, json, math, os, re, sys
 from pathlib import Path
 import numpy as np, scipy.signal, mne
@@ -152,7 +152,7 @@ for sub in subs:
                 assert max(abs(float(v)) for xyz in pos.values() for v in xyz) > 1.0, "values not mm-scale"
                 d = {"iEEGCoordinateSystem": cs0.get("iEEGCoordinateSystem"), "iEEGCoordinateUnits": "mm",
                      "iEEGCoordinateSystemDescription": (f"Coordinates copied from OpenNeuro ds004100 (CC0; same HUP patient, {cs0.get('iEEGCoordinateSystem')} space) "
-                                                         f"for the {n} contacts whose identity was confirmed from the signal (Oct 2026, code/jfb1030_450_ds004100_match.py); "
+                                                         f"for the {n} contacts whose identity was confirmed from the signal (Oct 2026, code/ds004100_match.py); "
                                                          f"the other contacts stay n/a. ds004100's coordsystem gives units 'm', but the values are in mm "
                                                          f"(its description: FreeSurfer surface RAS of a 256x256x256 mm^3 volume). ds004100: {cs0.get('iEEGCoordinateSystemDescription', '')}")}
                 for k_ in ("iEEGCoordinateProcessingDescription", "IntendedFor"):

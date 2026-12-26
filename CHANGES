@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+  - Include the full ODC-By-1.0 text and describe the file layout, channel counts and sampling rates.
+  - Align the conversion title and update references to the coordinate matching script. No signal changes.
+
 1.0.6	2026-12-26
   - Cite Pennsieve 326 v1, quote the study approval and clarify the clip inventory, repeated signals, source omissions and processing.
   - Remove a private cohort reference from the README and use a configurable workspace for the converter.

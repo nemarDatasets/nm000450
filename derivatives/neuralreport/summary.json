@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T22:57:12+00:00",
   "dataset_id": "nm000450",
-  "dataset_title": "Seizure severity score (Pattnaik et al., 2023)",
+  "dataset_title": "Seizure severity score: interictal, preictal and ictal intracranial EEG clips from 53 patients with epilepsy (Pattnaik et al., 2023)",
   "modality": "ieeg",
   "wrapper_class": "NemarBidsIeeg",
   "tier": "light",

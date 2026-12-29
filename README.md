@@ -1,4 +1,4 @@
-# Seizure severity score (Pattnaik et al., 2023)
+# Seizure severity score: interictal, preictal and ictal intracranial EEG clips from 53 patients with epilepsy (Pattnaik et al., 2023)
 
 This derivative iEEG dataset contains 1494 processed BrainVision clips from 53 patients at the Hospital of the University of Pennsylvania (HUP). It includes interictal, preictal and ictal signals and seizure severity measures.
 

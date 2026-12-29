@@ -236,7 +236,7 @@ json.dump(stats, open(f"{W}/build_stats.json", "w"), indent=1)
 print(json.dumps(stats))
 tot_h = sum(hours.values())
 wjson(f"{T}/dataset_description.json", {
-    "Name": "Seizure severity score (Pattnaik et al., 2023)",
+    "Name": "Seizure severity score: interictal, preictal and ictal intracranial EEG clips from 53 patients with epilepsy (Pattnaik et al., 2023)",
     "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "ODC-By-1.0", "Authors": ["Akash Pattnaik", "Brian Litt"],
     "HowToAcknowledge": "Cite the dataset (Pattnaik A, Litt B. Seizure severity score. Pennsieve Discover, doi:10.26275/gc2e-qd0w) and Pattnaik AR, Ghosn NJ, Ong IZ, et al. The seizure severity score: a quantitative tool for comparing seizures and their response to therapy. J Neural Eng 2023;20(4):046026, doi:10.1088/1741-2552/aceca1.",
     "Funding": ["N G: NSF graduate research fellowship.", "A R: NIH Grant T32NS09100607.", "E.C.: NINDS Grants R25NS065745, K23NS12140101A1, and the Burroughs Wellcome Fund.",
@@ -252,7 +252,7 @@ wjson(f"{T}/dataset_description.json", {
                     {"Name": "NEMAR repackaging (harness/b3w13_convert_severity.py)", "Description": "CSV -> BrainVision IEEE float32 (values = float32 of the CSV values), sidecars, events and scans from the release seizure table; xlsx docProps day set to 01."}],
     "SourceDatasets": [{"DOI": "doi:10.26275/gc2e-qd0w", "URL": "https://discover.pennsieve.io/datasets/326/version/1", "Version": "1"}]})
 readme_rel = open(f"{S}/readme.md").read().strip()
-readme = f"""# Seizure severity score dataset (Pattnaik et al. 2023): HUP iEEG clips (derivative dataset, mixed processing)
+readme = f"""# Seizure severity score: interictal, preictal and ictal intracranial EEG clips from 53 patients with epilepsy (Pattnaik et al., 2023)
 
 ## Overview
 NEMAR redistribution of Pennsieve Discover dataset 326, version 1 ("Seizure severity score", doi:10.26275/gc2e-qd0w;

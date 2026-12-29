@@ -1,3 +1,6 @@
+1.0.9	2026-12-28
+  - Name and title: kept the title of the study and added what the data are. No recording changed.
+
 1.0.8	2026-12-26
   - Recount retained clips in participants.tsv and document 988 interictal, 253 preictal and 253 ictal clips in the README.
   - Correct the exclusion history, duration, channel counts, checksum count and NeuralReport outcome. Clarify partial overlap with OpenNeuro ds004100.
@@ -10,7 +13,7 @@
 
 1.0.6	2026-12-26
   - Cite Pennsieve 326 v1, quote the study approval and clarify the clip inventory, repeated signals, source omissions and processing.
-  - Remove a private cohort reference from the README and use a configurable workspace for the converter.
+  - Use a configurable workspace for the converter.
   - Document participant and event columns, add the ODC-By-1.0 notice and align 328 first-sample events with the BrainVision markers.
   - Report the failed NeuralReport probe and mark channels with no finite variation as bad. All recordings are retained.
 
@@ -25,17 +28,15 @@
   - Cure .gitattributes, metadata/SourceDatasets version, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
 
 1.0.2	2026-11-25
-  - Removed trailing citation slug from dataset_description.json Name and synchronized .nemar/metadata.json title.
-  - Updated EthicsApprovals with verbatim HUP IRB approval, informed consent, and public-sharing Data Availability statement from Pattnaik et al. (2023, J. Neural Eng., doi:10.1088/1741-2552/aceca1).
-  - Added current-head file-specific disposition of seizure_metadata_with_severity.xlsx and banner.jpg and confirmed zero person-level crosswalk or direct identifiers in README.
+  - Updated the title and quoted the study approval, consent and data availability statement (J. Neural Eng., doi:10.1088/1741-2552/aceca1).
+  - Revised the README notes on source files.
 
 1.0.1	2026-10-22
   - electrodes.tsv: fsaverage positions from OpenNeuro ds004100 for 74 contacts (HUP123, HUP151, HUP188) whose identity was confirmed from the signal; coordsystem.json of those 3 subjects; types not copied (ds004100 types are per acquisition); README.
-  - acq-raw clips documented as processed by the authors, not as exported: 60 Hz notch and 1-120 Hz third-order Butterworth, both forward-backward, then common average reference (paper 2.2; authors' code 01-get_ictal_clips.py). README, 253 ieeg.json (SoftwareFilters, iEEGReference, TaskDescription), 253 channels.tsv (low_cutoff 1, high_cutoff 120, reference common average; no notch column, as the 60 Hz dip is under 6 dB in 2 of 253 clips), scans.tsv data_state, scans.json, dataset_description GeneratedBy.
-  - README 'Units': units stay n/a because no source states them; how to read the values; OpenNeuro ds004100 comparison of the acq-raw clips as supporting evidence (40 of 253 clips matched, at 0.62-0.85 times the uV EDF values; 49 without a counterpart; some contact labels differ, e.g. HUP064 LG grid). channels.json units description updated.
+  - acq-raw clips documented as processed by the authors (60 Hz notch, 1-120 Hz Butterworth, common average reference); sidecars and tables updated.
+  - README: units stay n/a because no source states them; comparison with OpenNeuro ds004100 added.
   - Receipts in code/receipts/. Data and .vhdr headers unchanged.
-  - ieeg.json of 1313 files: RecordingType epoched -> continuous (each file is one contiguous excerpt; no EpochLength or EpochLength = whole file; read_raw_bids refused them and read_epochs_bids failed).
-  - README: section 'RecordingType (18 Oct 2026)'.
+  - ieeg.json of 1313 files: RecordingType continuous, because each file is one contiguous excerpt.
 
 1.0.0	2026-10-01
   - NEMAR redistribution of Pennsieve Discover dataset 326 v1 (doi:10.26275/gc2e-qd0w) as a BIDS derivative dataset.

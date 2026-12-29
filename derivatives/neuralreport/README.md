@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Seizure severity score (Pattnaik et al., 2023)`.
+Automated signal quality and feasibility summary for `Seizure severity score: interictal, preictal and ictal intracranial EEG clips from 53 patients with epilepsy (Pattnaik et al., 2023)`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG

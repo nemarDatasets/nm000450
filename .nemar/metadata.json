@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Seizure severity score (Pattnaik et al., 2023)",
-  "description": "A derivative intracranial EEG dataset of 1494 processed BrainVision clips from 53 epilepsy patients at the Hospital of the University of Pennsylvania. It contains interictal, preictal and ictal recordings with seizure severity measures, supporting quantitative comparison of seizures and their response to therapy. The clips were converted to BIDS from the Pennsieve release of the Seizure severity score dataset.",
-  "methods_description": "Clips were recorded at 500, 512 or 1024 Hz. The authors applied a 60 Hz notch filter, 1-120 Hz Butterworth band-pass filtering and common average referencing. Interictal and preictal 60-second windows were resampled to 200 Hz and filtered at 0.5-80 Hz. Ictal clips were kept at the recording rate. Contacts in white matter, outside the brain or with noise were excluded from SEEG data.",
+  "title": "Seizure severity score: interictal, preictal and ictal intracranial EEG clips from 53 patients with epilepsy (Pattnaik et al., 2023)",
+  "description": "A BIDS-formatted derivative intracranial EEG dataset of 1494 processed clips from 53 patients with epilepsy recorded at the Hospital of the University of Pennsylvania. It comprises interictal, preictal and ictal segments with seizure severity measures, converted from the Pennsieve 'Seizure severity score' release. Signals were notch-filtered, band-pass filtered and common-average referenced, and the interictal and preictal windows were resampled to 200 Hz.",
+  "methods_description": "Clinical iEEG (SEEG/ECoG) was acquired at 500, 512 or 1024 Hz. The authors applied a 60 Hz notch, a 1-120 Hz Butterworth filter and common average referencing. Interictal and preictal 60-second windows were resampled to 200 Hz and filtered at 0.5-80 Hz, while ictal clips kept the recording rate. Signals were converted from CSV to BrainVision float32.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -95,18 +95,18 @@
       "award_number": "R01NS125137"
     },
     {
-      "funder_name": "Pennsylvania Tobacco Fund"
-    },
-    {
-      "funder_name": "Thornton Foundation"
+      "funder_name": "NINDS",
+      "award_number": "DP1NS122038"
     },
     {
       "funder_name": "American Epilepsy Society",
       "award_number": "953257"
     },
     {
-      "funder_name": "NINDS",
-      "award_number": "DP1NS122038"
+      "funder_name": "Pennsylvania Tobacco Fund"
+    },
+    {
+      "funder_name": "Thornton Foundation"
     },
     {
       "funder_name": "Mirowski Family Foundation"
@@ -118,7 +118,7 @@
     "ieeg"
   ],
   "sizes": [
-    "10.45 GB (3077 files)"
+    "10.38 GB (1495 files)"
   ],
   "formats": [
     ".eeg",
@@ -131,5 +131,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "699ea2c626f755a63c66a7db5b59c8577028f93a0469eb959029128b988894ec"
+  "source_hash": "bfcf75c38350bf017273347525b3083ceb1c1e3e61e37ebf198fdd1d70f0e46a"
 }

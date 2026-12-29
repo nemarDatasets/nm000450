@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Seizure severity score: interictal, preictal and ictal intracranial EEG clips from 53 patients with epilepsy (Pattnaik et al., 2023)",
-  "description": "A BIDS-formatted derivative intracranial EEG dataset of 1494 processed clips from 53 patients with epilepsy recorded at the Hospital of the University of Pennsylvania. It comprises interictal, preictal and ictal segments with seizure severity measures, converted from the Pennsieve 'Seizure severity score' release. Signals were notch-filtered, band-pass filtered and common-average referenced, and the interictal and preictal windows were resampled to 200 Hz.",
-  "methods_description": "Clinical iEEG (SEEG/ECoG) was acquired at 500, 512 or 1024 Hz. The authors applied a 60 Hz notch, a 1-120 Hz Butterworth filter and common average referencing. Interictal and preictal 60-second windows were resampled to 200 Hz and filtered at 0.5-80 Hz, while ictal clips kept the recording rate. Signals were converted from CSV to BrainVision float32.",
+  "description": "A BIDS-formatted derivative iEEG dataset of 1494 processed interictal, preictal and ictal clips from 53 patients with epilepsy recorded at the Hospital of the University of Pennsylvania. It is converted from the Pennsieve 'Seizure severity score' release and includes seizure event annotations and severity-related measures. Clips were notch- and band-pass filtered, common-average referenced, and the interictal and preictal windows were resampled to 200 Hz.",
+  "methods_description": "Intracranial EEG (SEEG/ECoG) was acquired at 500, 512 or 1024 Hz. Preprocessing applied a 60 Hz notch, a 1-120 Hz Butterworth band-pass and common average referencing. Interictal and preictal 60-second windows were resampled to 200 Hz and filtered at 0.5-80 Hz, while ictal clips were kept at the recording rate. The signals were converted from CSV to BrainVision float32 format.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -131,5 +131,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bfcf75c38350bf017273347525b3083ceb1c1e3e61e37ebf198fdd1d70f0e46a"
+  "source_hash": "75ffb4a85f8441f42a0f25662a0c4fe460a1eea31bd8bb32a95a91df2551245b"
 }
